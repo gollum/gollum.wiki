@@ -50,3 +50,8 @@ The script understands the parameters `start`, `stop`, `restart`, and `status`.
 Basic information on OpenRC can be found [here](https://en.wikipedia.org/wiki/OpenRC).
 
 Complete example of the service can be seen [here](https://github.com/gollum/gollum/tree/master/contrib/openrc).
+
+## FreeBSD
+
+A basic script to run it on FreeBSD as deamon can be found [here](https://gist.github.com/fliiiix/319f08ac553f95b31342250971a66260)
+
