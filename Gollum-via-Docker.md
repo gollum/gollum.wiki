@@ -6,7 +6,7 @@ If you don't have Docker already installed, Docker Toolbox is a convenient packa
 After Docker installs, choose to launch the **Docker Quickstart Terminal** which will automatically setup Docker and VirtualBox for the first time.
 
 _Be sure to note the IP of the docker virtual machine, if running through VirtualBox!_
-```
+``
                         ##         .
                   ## ## ##        ==
                ## ## ## ## ##    ===
