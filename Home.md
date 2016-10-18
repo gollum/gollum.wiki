@@ -1,4 +1,4 @@
-## Navigate this page:
+### Navigate this page:
 1. [Setting page titles](#page-titles)
 1. [Using subpages](#subpages)
 1. [Page sanitization (security note)](#page-sanitization)
