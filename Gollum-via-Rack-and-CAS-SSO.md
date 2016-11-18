@@ -1,5 +1,5 @@
 # Set a CAS server
-For the CAS server you can use [Jasig CAS server](http://jasig.github.io/cas/4.0.x/index.html) or [RubyCas-server](https://github.com/rubycas/rubycas-server/wiki).
+For the CAS server you can use [Jasig CAS server](https://wiki.jasig.org/display/CAS/Home) or [RubyCas-server](https://github.com/rubycas/rubycas-server/wiki).
 
 ## Servers 
 
