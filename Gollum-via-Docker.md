@@ -37,10 +37,10 @@ git init
 * Create a new file in the workspace folder with the exact name of `Dockerfile` and paste the following contents inside:
 ```
 FROM ruby
-RUN apt-get -y update && apt-get -y install libicu-dev
+RUN apt-get -y update && apt-get -y install libicu-dev cmake && rm -rf /var/lib/apt/lists/*
+RUN gem install github-linguist
 RUN gem install gollum
 RUN gem install org-ruby  # optional
-VOLUME /wiki
 WORKDIR /wiki
 CMD ["gollum", "--port", "80"]
 EXPOSE 80
@@ -50,7 +50,7 @@ This file will instruct Docker to:
 
 1. baseline its image from the [official Ruby repo on Docker Hub](https://hub.docker.com/_/ruby/)
 2. install developer tools, gollum and its dependencies (e.g. for the GUI). Note: You can install any of the [rendering gems](https://github.com/gollum/gollum/#markups) supported by gollum.
-3. change the working directory of the Docker container to and provide a external symlink (for the actual OS to connect to) for a folder inside the container called `/wiki` 
+3. change the working directory of the Docker container to and provide an external symlink (for the actual OS to connect to) for a folder inside the container called `/wiki` 
 4. start the gollum engine automatically on port 80
 5. expose the container's port so we can connect to it on our machine
 
@@ -76,7 +76,7 @@ Special thanks to (https://github.com/dduportal-dockerfiles/docker-compose/issue
 ```
 $ docker run -v /`pwd`:/wiki -p 4567:80 gollum
 ```
-This will bind our current folder as a symlink to the container's `/wiki` folder and forward port `80` of the container to port `4567` (Gollum's default). Note: if Docker is running _inside_ VirtualBox (e.g. on Windows or Mac) then this is to the IP of VirtualBox as noted above, not localhost of the OS. See the following discussion on setting up automatic VirtualBox forwarding to localhost: [https://forums.docker.com/t/using-localhost-for-to-access-running-container/3148/3](https://forums.docker.com/t/using-localhost-for-to-access-running-container/3148/3)
+This will bind our current folder as a symlink to the container's `/wiki` folder and forward port `80` of the container to port `4567` (Gollum's default). Note: if Docker is running _inside_ VirtualBox (e.g. on Windows or Mac) then this is the IP of VirtualBox as noted above, not localhost of the OS. See the following discussion on setting up automatic VirtualBox forwarding to localhost: [https://forums.docker.com/t/using-localhost-for-to-access-running-container/3148/3](https://forums.docker.com/t/using-localhost-for-to-access-running-container/3148/3)
 
 Note: the symlink and port forwarding can also be setup using the Kitematic GUI once the container is running.
 
