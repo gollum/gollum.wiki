@@ -119,7 +119,7 @@ The following tag will create a link to another Gollum page:
 [[cannonical-page-filename]]
 ```
 
-Cannonical page filename is the page's filename, but after applying these rules:
+Canonical page filename is the page's filename, but after applying these rules:
 * Extension is tossed away.
 * Spaces (U+0020) are replaced with dashes (U+002D).
 * Forward slashes (U+002F) are replaced with dashes (U+002D).
@@ -140,7 +140,7 @@ As opposed to the link tag, this one is dedicated to pages, has a special syntax
 
 ## Table-of-contents (TOC) tag
 
-Gollum provides a special tag to embed table of contents into a page:
+Gollum provides a special tag for embedding a table of contents into a page:
 ```
 [[_TOC_]]
 ```
@@ -223,7 +223,7 @@ In this case, the `/lib/gollum/app.rb` file will be included in the page, and sy
 
 # MACROS
 
-Beside tags, Gollum provides another layer of its own markup - macros. The main differences are:
+Besides tags, Gollum provides another layer of its own markup - macros. The main differences are:
 * Tags are all predefined and can not be customized. Macros can be customized and you can even create your own.
 * Different syntax.
 
@@ -252,7 +252,7 @@ Each Macro must:
 For example, look at the implementation of the [AllPages Macro](https://github.com/gollum/gollum-lib/blob/master/lib/gollum-lib/macro/all_pages.rb).
 
 **Notes:**
-* If you have created a useful Macro, please consider making a pull request to [gollum-lib](https://github.com/gollum/gollum-lib).
+* If you have created a useful Macro, please consider making a pull request to [gollum-lib](https://github.com/gollum/gollum-lib). 
 * If you have an idea for a useful Macro, please consider creating an issue for [gollum](https://github.com/gollum/gollum).
 
 # DIAGRAMS
@@ -308,6 +308,6 @@ By default, Gollum uses the `TeX-AMS-MML_HTMLorMML` config with the `autoload-al
 * When using the `Org-mode` markup, you will have to wrap display math blocks in `#+BEGIN_HTML ... #+END_HTML` blocks.
 
 # Authentication
-Out of the box Gollum doesn't support user authentication. A separate project exists, OmniGollum, that adds OmniAuth for Gollum, [https://github.com/arr2036/omnigollum](https://github.com/arr2036/omnigollum).  With OmniGollum one can add numerous OAuth providers (Github, Google, etc).
+Out of the box, Gollum doesn't support user authentication. A separate project exists, OmniGollum, that adds OmniAuth for Gollum, [https://github.com/arr2036/omnigollum](https://github.com/arr2036/omnigollum).  With OmniGollum one can add numerous OAuth providers (Github, Google, etc).
 
 A third party guide to configure both Gollum and GollumAuth can be found here: [Gollum authentication guide](http://ronnieroller.com/Gollum)
