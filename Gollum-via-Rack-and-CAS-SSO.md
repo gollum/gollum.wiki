@@ -44,7 +44,7 @@ Accepts any username as valid as long as the password is "testpassword"; otherwi
 
 Now you can use https://127.0.0.1:1443/cas as ```sso``` parameter
 
-# Set Golum
+# Set Gollum
 You can also run gollum with any rack-compatible server CAS SSO inside. It's obvioulsy like [Gollum via Rack](Gollum via Rack), you have to setup the CAS client in this  ```config.ru``` file inside your wiki repository.
 
 ```ruby
