@@ -8,7 +8,7 @@ sudo gem install gollum
 ## Ubuntu 15.04/15.10/16.04
 Install `gollum` system-wide.
 ```
-sudo apt-get install ruby ruby-dev make zlib1g-dev libicu-dev build-essential git
+sudo apt-get install ruby ruby-dev make zlib1g-dev libicu-dev build-essential git cmake
 sudo gem install gollum
 ```
 
