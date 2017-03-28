@@ -52,6 +52,8 @@ Gollum::Filter::PlantUML.configure do |config|
 end
 ```
 
+Note: the server url must **not** have a trailing slash!
+
 ## Gollum configuration
 
 If you are using [Gollum](https://github.com/gollum/gollum) you can create a config.rb file with the snipped above
