@@ -41,12 +41,10 @@ You can change the port and other parameters in the */etc/tomcat7/server.xml* fi
 ## Configuring a PlantUML server
 
 By default gollum-lib expects the PlantUML server to be located on *http://localhost:8080/plantuml/png*.
-If the PlantUML server is on a different location you can change the default by calling the following
-snipped in your code:
+If the PlantUML server is on a different location you can change the default by adding the following
+snippet  to your `config.rb` file for gollum (do not forget to use the `--config` option when starting gollum!):
 
 ```ruby
-require "gollum-lib"
-
 Gollum::Filter::PlantUML.configure do |config|
     config.url = "http://my-own-plantuml.com:8080/plantuml/png"
 end
@@ -54,23 +52,18 @@ end
 
 Note: the server url must **not** have a trailing slash!
 
-## Gollum configuration
+### SSL
 
-If you are using [Gollum](https://github.com/gollum/gollum) you can create a config.rb file with the snipped above
-to configure the PlantUML server endpoint:
+You can use an https PlantUML server simply by setting `config.url` in the snippet above to a valid "https" url. However, this may fail if gollum can't verify your PlantUML server's SSL certificate. To work around this, either:
+* (**Recommended**) Set the right CA files for ruby's `Net/HTTP` library to use from inside `config.rb`. See [here](https://gist.github.com/jjb/996510) for an example of how to do this.
+* (**Make sure you know what you're doing**) Disable SSL certificate checking by adding the following to your `config.rb`:
 
 ```ruby
-## file: config.rb
-## Note: do not require gollum-lib
-
 Gollum::Filter::PlantUML.configure do |config|
     config.url = "http://my-own-plantuml.com:8080/plantuml/png"
+    config.verify_ssl = false
 end
 ```
-
-then you can invoke Gollum using the --config option:
-
-    my-wiki$ gollum --config config.rb
 
 ## PNG, SVG, ASCII
 
