@@ -286,6 +286,7 @@ You can embed any of the diagram types supported by PlantUML: sequence diagrams,
 **Notes:**
 * For wireframe diagrams, you must use the `*@startuml*` tag followed by the `*salt*` keyword syntax. The new `*@salt*` syntax is not supported. See [link](http://plantuml.sourceforge.net/salt.html).
 * There cannot be empty lines inside the @startuml/@enduml block. PlantUML expects a single paragraph and adding empty lines in between will be read as multiple paragraphs.
+* If you do not want to use your own PlantUML server, you can configure `https://www.plantuml.com/plantuml/png` as the server to use. See [here](https://github.com/gollum/gollum/wiki/Custom-PlantUML-Server#gollum-configuration) on how to configure which server to use.
 
 # MATHEMATICS
 
