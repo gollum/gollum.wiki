@@ -73,12 +73,33 @@ Then install gem compilation dependency:
 sudo port install icu
 ```
 
+For CharlockHolmes, you might try this (assumes standard macports directory `/opt/local`)
+```
+sudo gem install charlock_holmes -- --with-icu-dir=/opt/local/lib/icu --with-opt-include=/opt/local/include/ --with-opt-lib=/opt/local/lib/
+```
+
 And finally, install gollum:
 ```
 sudo gem install gollum
 ```
-
-
+---
+If you get this error:
+```
+$ sudo gem install gollum
+Fetching: posix-spawn-0.3.13.gem (100%)
+Building native extensions.  This could take a while...
+ERROR:  While executing gem ... (Errno::EPERM)
+    Operation not permitted - /usr/bin/posix-spawn-benchmark
+```
+You could try this:
+```
+sudo gem install gollum --user-install
+```
+`--user-install` means that the gems (gollum and its dependencies) will be installed user your user home direcory, for example: `~/.gem/ruby/2.0.0/`. So in order to run `gollum` from that directory, do this:
+```
+~/.gem/ruby/2.0.0/bin/gollum
+```
+---
 ### Using Ruby Version Manager (RVM)
 
 Use RVM to install the current version of ruby and use this version as the default `ruby` command:
