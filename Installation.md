@@ -12,6 +12,11 @@ sudo apt-get install ruby ruby-dev make zlib1g-dev libicu-dev build-essential gi
 sudo gem install gollum
 ```
 
+You might also need to do this (see [this issue](https://github.com/gollum/gollum/issues/907) for more explanation:
+```
+sudo gem install github-markdown
+```
+
 ## Debian
 Install `gollum` system-wide.
 ```
