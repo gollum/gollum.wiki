@@ -1,7 +1,3 @@
----
-yaml: [test, [yaml, test]]
----
-
 ### Navigate this page:
 1. [Setting page titles](#page-titles)
 1. [Using subpages](#subpages)
