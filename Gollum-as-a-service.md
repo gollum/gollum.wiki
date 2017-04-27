@@ -53,5 +53,5 @@ Complete example of the service can be seen [here](https://github.com/gollum/gol
 
 ## FreeBSD
 
-A basic script to run it on FreeBSD as deamon can be found [here](https://gist.github.com/fliiiix/319f08ac553f95b31342250971a66260)
+A script to run it on FreeBSD as deamon can be found in the latest `www/rubgem-gollum` pkg [here](https://svnweb.freebsd.org/ports/head/www/rubygem-gollum/files/gollum.in?view=markup)
 
