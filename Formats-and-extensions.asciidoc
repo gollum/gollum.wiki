@@ -73,9 +73,9 @@ Gollum::Markup.formats[:asciidoc] = {
 
 ### Changing github-markup's default renderings settings (e.g., turning asciidoctor's safe mode on)
 ```ruby
-GitHub::Markup.markups.reject! {|markup| markup.regexp.to_s == '(?-mix:adoc|asc(iidoc)?)' }
+GitHub::Markup.markups.reject! {|_name, markup| markup.regexp.to_s == '(?-mix:adoc|asc(iidoc)?)' }
 
-GitHub::Markup.markup(:asciidoctor, /adoc|asc(iidoc)?/) do |content|
+GitHub::Markup.markup(:asciidoc, :asciidoctor, /adoc|asc(iidoc)?/, ["AsciiDoc"]) do |content|
   Asciidoctor::Compliance.unique_id_start_index = 1
   Asciidoctor.convert(content, :safe => :safe, :attributes => %w(showtitle=@ idprefix idseparator=- env=github env-github source-highlighter=html-pipeline))
 end
