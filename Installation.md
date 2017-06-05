@@ -24,6 +24,15 @@ apt-get install build-essential make ruby1.9.3 rubygems ruby-dev \
     libicu-dev zlib1g-dev libicu-dev
 gem1.9.3 install gollum
 ```
+## Debian 8.8
+Install `gollum` system-wide.
+
+```
+# apt install ruby ruby-dev build-essential zlib1g-dev libicu-dev
+# gem install gollum
+```
+
+Alternatively prefix each command with `sudo` if you've configured `sudo` on your debian machine.
 
 ## CentOS 7
 Install `gollum` system-wide.
