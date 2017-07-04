@@ -17,21 +17,20 @@ You might also need to manually install `github-markdown` (e.g. if markdown tabl
 sudo gem install github-markdown
 ```
 
-## Debian
-Install `gollum` system-wide.
-```
-apt-get install build-essential make ruby1.9.3 rubygems ruby-dev \
-    libicu-dev zlib1g-dev libicu-dev
-gem1.9.3 install gollum
-```
-## Debian 8.8
+## Debian 9.0/8.8
 Install `gollum` system-wide.
 
 ```
 # apt install ruby ruby-dev build-essential zlib1g-dev libicu-dev
 # gem install gollum
 ```
-
+## Debian legacy
+Install `gollum` system-wide.
+```
+apt-get install build-essential make ruby1.9.3 rubygems ruby-dev \
+    libicu-dev zlib1g-dev libicu-dev
+gem1.9.3 install gollum
+```
 Alternatively prefix each command with `sudo` if you've configured `sudo` on your debian machine.
 
 ## CentOS 7
