@@ -311,4 +311,4 @@ By default, Gollum uses the `TeX-AMS-MML_HTMLorMML` config with the `autoload-al
 # Authentication
 Out of the box, Gollum doesn't support user authentication. A separate project exists, OmniGollum, that adds OmniAuth for Gollum, [https://github.com/arr2036/omnigollum](https://github.com/arr2036/omnigollum).  With OmniGollum one can add numerous OAuth providers (Github, Google, etc).
 
-A third party guide to configure both Gollum and GollumAuth can be found here: [Gollum authentication guide](http://ronnieroller.com/Gollum)
+A third party guide to configure both Gollum and GollumAuth can be found here: [Gollum authentication guide](http://ronnieroller.com/Gollum) 
