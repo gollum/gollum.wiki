@@ -33,7 +33,7 @@ The syntax:
 <!-- --- title: My page title -->
 ```
 
-Note that the metadata must be the first piece of text on the page.
+Note that the metadata must be the first piece of text on the page..
 
 # SUBPAGES
 
