@@ -3,6 +3,7 @@
 1. Page filenames may contain any printable UTF-8 character except space (U+0020) and forward slash (U+002F). If you commit a page with any of these characters in the name, it will not be accessible via the web interface.
 2. Pages can link/include one another with filenames but there is only a single namespace for pages, so all page filenames should be globally unique.
 3. Page file directory (see [Configuration](https://github.com/gollum/gollum#configuration)) works internally but still exposes the internal directory structure to end users. If, for example, page file directory is set to `my-wiki/pages`, page URLs will still contain `my-wiki/pages`.
+4. If wiki is a git submodule, then gollum will not see any files in the directory.
 
 ## ASCIIDOC: DIRECTIVES
 
