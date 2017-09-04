@@ -21,7 +21,7 @@ If you start Gollum with the `--h1-title` option, then the first `<h1>` header o
 # This is my title
 # This is the first h1 that will be displayed
 ```
-f
+
 will be rendered with the `This is my title` page title. The first header rendered in the page's text will be `This is the first h1 that will be displayed`.
 
 This option overrides the metadata syntax.
