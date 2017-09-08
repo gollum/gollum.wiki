@@ -42,6 +42,7 @@ sudo gem install gollum
 ```
 
 ## Alpine
+
 ````
 apk --update add alpine-sdk icu-dev 
 gem install gollum 
