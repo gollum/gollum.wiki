@@ -41,6 +41,12 @@ sudo yum install ruby ruby-devel libicu libicu-devel zlib zlib-devel git
 sudo gem install gollum
 ```
 
+## Alpine
+````
+apk --update add alpine-sdk icu-dev 
+gem install gollum 
+```
+
 ## Windows
 > **Warning**: Windows support is still in the works! [Many things do not work right now](https://github.com/gollum/gollum/issues/1044), and [many of the tests are currently failing](https://github.com/gollum/gollum/issues/1044#issuecomment-126784479). Proceed at your own risk!
 
