@@ -42,7 +42,7 @@ RUN gem install github-linguist
 RUN gem install gollum
 RUN gem install org-ruby  # optional
 WORKDIR /wiki
-CMD ["gollum", "--port", "80"]
+ENTRYPOINT ["gollum", "--port", "80"]
 EXPOSE 80
 ```
 
