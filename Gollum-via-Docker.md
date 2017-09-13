@@ -78,6 +78,11 @@ $ docker run -v /`pwd`:/wiki -p 4567:80 gollum
 ```
 This will bind our current folder as a symlink to the container's `/wiki` folder and forward port `80` of the container to port `4567` (Gollum's default). Note: if Docker is running _inside_ VirtualBox (e.g. on Windows or Mac) then this is the IP of VirtualBox as noted above, not localhost of the OS. See the following discussion on setting up automatic VirtualBox forwarding to localhost: [https://forums.docker.com/t/using-localhost-for-to-access-running-container/3148/3](https://forums.docker.com/t/using-localhost-for-to-access-running-container/3148/3)
 
+The gollum instance can be further customized at runtime by passing command line options at the end of the docker run invocation.
+```
+$ docker run -v `pwd`:/wiki -p 4567:80 gollum --live-preview
+```
+
 Note: the symlink and port forwarding can also be setup using the Kitematic GUI once the container is running.
 
 ## Accessing the Gollum GUI
