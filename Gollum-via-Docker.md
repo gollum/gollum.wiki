@@ -87,3 +87,18 @@ Note: the symlink and port forwarding can also be setup using the Kitematic GUI 
 
 ## Accessing the Gollum GUI
 * Access the GUI using the web browser [http://127.0.0.1:4567](http://127.0.0.1:4567) or the IP:4567 of the VirtualBox host.
+
+## 3rd Party Docker Images at Docker Hub
+
+There are a couple of [ready-to-use Gollum Docker Images to be found at Docker Hub](https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=gollum&starCount=0). A quick overview
+
+* [suttang/gollum](https://hub.docker.com/r/suttang/gollum/): Plain gollum; ubuntu:14.04; Most stars
+* [winkapp/docker-gollum](https://hub.docker.com/r/winkapp/docker-gollum/): Plain gollum, forked from suttang/gollum, newer. Most pulls.
+* [genebarker/gollum](https://hub.docker.com/r/genebarker/gollum/): Gollum & Apache; Debian 8 (Jessie) with support for HTTP and strict HTTPS (HSTS)
+* [justbuchanan/gollum-docker](https://hub.docker.com/r/justbuchanan/gollum-docker/): Gollum with Rugged Adapter; Archlinux;
+* [l3iggs/gollum/](https://hub.docker.com/r/l3iggs/gollum/): Gollum & thin, HTTPS; Archlinux
+* [pjeby/gollum-portable](https://hub.docker.com/r/pjeby/gollum-portable/): Gollum's git author can be configured
+* [silviof/docker-gollum-wuki/](https://hub.docker.com/r/silviof/docker-gollum-wuki/): Gollum with yaml config
+* [heichblatt/gollum/](https://hub.docker.com/r/heichblatt/gollum/): Gollum & Apache
+* [cloudogu/smeagol](https://github.com/cloudogu/smeagol): Gollum in JRuby, CAS, SCMManager, Support for Multiple Repos
+* [schnatterer/gollum-galore/](https://hub.docker.com/r/schnatterer/gollum-galore/): Gollum & Caddy (Other Options: NGINX, Traefik); Alpine; HTTPS, HTTP2, GZIP, BasicAuth, etc. ; Openshift v3 Example;
