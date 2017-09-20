@@ -1,4 +1,5 @@
 Gollum wikis can be run inside a Docker container on Windows, Mac or Linux. The following guide assumes minimal working knowledge of Docker.
+Note that there are also some ready-to-use 3rd Party Docker images at docker Hub. See [bellow](#3rd-party-docker-images-at-docker-hub)
 
 ## Prerequisite: Docker
 If you don't have Docker already installed, Docker Toolbox is a convenient package of the Docker binary, VirtualBox (which is used to house containers) and a GUI called Kitematic. Download the version for your operating system here: [https://www.docker.com/docker-toolbox](https://www.docker.com/docker-toolbox)
@@ -96,9 +97,9 @@ There are a couple of [ready-to-use Gollum Docker Images to be found at Docker H
 * [winkapp/docker-gollum](https://hub.docker.com/r/winkapp/docker-gollum/): Plain gollum, forked from suttang/gollum, newer. Most pulls.
 * [genebarker/gollum](https://hub.docker.com/r/genebarker/gollum/): Gollum & Apache; Debian 8 (Jessie) with support for HTTP and strict HTTPS (HSTS)
 * [justbuchanan/gollum-docker](https://hub.docker.com/r/justbuchanan/gollum-docker/): Gollum with Rugged Adapter; Archlinux;
-* [l3iggs/gollum/](https://hub.docker.com/r/l3iggs/gollum/): Gollum & thin, HTTPS; Archlinux
+* [l3iggs/gollum](https://hub.docker.com/r/l3iggs/gollum/): Gollum & thin, HTTPS; Archlinux
 * [pjeby/gollum-portable](https://hub.docker.com/r/pjeby/gollum-portable/): Gollum's git author can be configured
-* [silviof/docker-gollum-wuki/](https://hub.docker.com/r/silviof/docker-gollum-wuki/): Gollum with yaml config
-* [heichblatt/gollum/](https://hub.docker.com/r/heichblatt/gollum/): Gollum & Apache
+* [silviof/docker-gollum-wuki](https://hub.docker.com/r/silviof/docker-gollum-wuki/): Gollum with yaml config
+* [heichblatt/gollum](https://hub.docker.com/r/heichblatt/gollum/): Gollum & Apache
 * [cloudogu/smeagol](https://github.com/cloudogu/smeagol): Gollum in JRuby, CAS, SCMManager, Support for Multiple Repos
-* [schnatterer/gollum-galore/](https://hub.docker.com/r/schnatterer/gollum-galore/): Gollum & Caddy (Other Options: NGINX, Traefik); Alpine; HTTPS, HTTP2, GZIP, BasicAuth, etc. ; Openshift v3 Example;
+* [schnatterer/gollum-galore](https://hub.docker.com/r/schnatterer/gollum-galore/): Gollum & Caddy (Other Options: NGINX, Traefik); Alpine; HTTPS, HTTP2, GZIP, BasicAuth, etc. ; Openshift v3 Example;
