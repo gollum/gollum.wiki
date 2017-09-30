@@ -1,5 +1,5 @@
 Gollum wikis can be run inside a Docker container on Windows, Mac or Linux. The following guide assumes minimal working knowledge of Docker.
-Note that there are also some ready-to-use 3rd Party Docker images at docker Hub. See [bellow](#3rd-party-docker-images-at-docker-hub)
+Note that there are also some ready-to-use 3rd Party Docker images at docker Hub. See [below](#3rd-party-docker-images-at-docker-hub)
 
 ## Prerequisite: Docker
 If you don't have Docker already installed, Docker Toolbox is a convenient package of the Docker binary, VirtualBox (which is used to house containers) and a GUI called Kitematic. Download the version for your operating system here: [https://www.docker.com/docker-toolbox](https://www.docker.com/docker-toolbox)
