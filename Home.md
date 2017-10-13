@@ -316,5 +316,5 @@ A separate project exists, [OmniGollum](https://github.com/arr2036/omnigollum), 
 
 There are some third party guides to add secure authentication to Gollum via OmniGollum:
 
-- [Installing Gollum with SSL authentication and Disqus comments on Ubuntu](https://projects.davidplanella.org/preview#adding-secure-authentication) by David Planella
+- [Installing Gollum with SSL authentication and Disqus comments on Ubuntu](https://projects.davidplanella.org/open-source/gollum-wiki-installation#adding-secure-authentication) by David Planella
 - [Gollum authentication guide](http://ronnieroller.com/Gollum) by Ronnie Roller
