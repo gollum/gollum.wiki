@@ -1,37 +1,42 @@
-## Ubuntu 14.04
-Install `gollum` system-wide.
-```
-sudo apt-get install ruby1.9.1 ruby1.9.1-dev make zlib1g-dev libicu-dev build-essential git
-sudo gem install gollum
-```
+## Ubuntu
 
-## Ubuntu 15.04/15.10/16.04
-Install `gollum` system-wide.
+### Ubuntu 16.04 LTS
+
+Install `gollum` system-wide:
+
 ```
 sudo apt-get install ruby ruby-dev make zlib1g-dev libicu-dev build-essential git cmake
 sudo gem install gollum
 ```
 
-You might also need to manually install `github-markdown` (e.g. if markdown tables don't render properly. See [this issue](https://github.com/gollum/gollum/issues/907) for more explanation):
+That will cover the most basic installation on a local machine. If you are planning to install Gollum on a server, you can follow the third party [Gollum installation guide](https://projects.davidplanella.org/open-source/gollum-wiki-installation).
+
+:information_source: On Ubuntu 14.04 LTS, the Ruby packages to install are `ruby1.9.1` and `ruby1.9.1-dev`
+
+:information_source: You might also need to manually install `github-markdown` (e.g. if markdown tables don't render properly. See [this issue](https://github.com/gollum/gollum/issues/907) for more explanation):
 ```
 sudo gem install github-markdown
 ```
 
-## Debian 9.0/8.8
-Install `gollum` system-wide.
+## Debian
+
+### Debian 9.0/8.8
+
+Install `gollum` system-wide as root:
 
 ```
-# apt install ruby ruby-dev build-essential zlib1g-dev libicu-dev
-# gem install gollum
+apt install ruby ruby-dev build-essential zlib1g-dev libicu-dev
+gem install gollum
 ```
-## Debian legacy
+### Debian legacy
 Install `gollum` system-wide.
 ```
 apt-get install build-essential make ruby1.9.3 rubygems ruby-dev \
     libicu-dev zlib1g-dev libicu-dev
 gem1.9.3 install gollum
 ```
-Alternatively prefix each command with `sudo` if you've configured `sudo` on your debian machine.
+
+:information_source: Alternatively prefix each command with `sudo` if you've configured `sudo` on your debian machine.
 
 ## CentOS 7
 Install `gollum` system-wide.
@@ -73,7 +78,8 @@ gem install gollum
 On Yosemite (10.10), there seem to be additional problems installing [nokogiri](https://github.com/sparklemotion/nokogiri) (more can be found [here](https://github.com/sparklemotion/nokogiri/issues/1235)). Working fix seems to be:
 
 ```
-sudo gem install nokogiri -v '1.6.6.2' -- --use-system-libraries --with-xml2-include=/usr/include/libxml2 --with-xml2-lib=/usr/lib
+sudo gem install nokogiri -v '1.6.6.2' -- --use-system-libraries \
+     --with-xml2-include=/usr/include/libxml2 --with-xml2-lib=/usr/lib
 ```
 
 ### Using MacPorts package manager
@@ -95,15 +101,19 @@ sudo port install icu
 
 For CharlockHolmes, you might try this (assumes standard macports directory `/opt/local`)
 ```
-sudo gem install charlock_holmes -- --with-icu-dir=/opt/local/lib/icu --with-opt-include=/opt/local/include/ --with-opt-lib=/opt/local/lib/
+sudo gem install charlock_holmes -- --with-icu-dir=/opt/local/lib/icu \
+     --with-opt-include=/opt/local/include/ --with-opt-lib=/opt/local/lib/
 ```
 
 And finally, install gollum:
 ```
 sudo gem install gollum
 ```
----
+
+#### Troubleshooting
+
 If you get this error:
+
 ```
 $ sudo gem install gollum
 Fetching: posix-spawn-0.3.13.gem (100%)
@@ -111,18 +121,25 @@ Building native extensions.  This could take a while...
 ERROR:  While executing gem ... (Errno::EPERM)
     Operation not permitted - /usr/bin/posix-spawn-benchmark
 ```
+
 You could try this:
+
 ```
 sudo gem install gollum --user-install
 ```
-`--user-install` means that the gems (gollum and its dependencies) will be installed user your user home direcory, for example: `~/.gem/ruby/2.0.0/`. So in order to run `gollum` from that directory, do this:
+
+`--user-install` means that the gems (gollum and its dependencies) will be installed user your user home direcory, for example: `~/.gem/ruby/2.0.0/`. 
+
+So in order to run `gollum` from that directory, do this:
+
 ```
 ~/.gem/ruby/2.0.0/bin/gollum
 ```
----
+
 ### Using Ruby Version Manager (RVM)
 
 Use RVM to install the current version of ruby and use this version as the default `ruby` command:
+
 ```
 sudo rvm install current && rvm use current
 ```
