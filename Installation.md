@@ -82,6 +82,21 @@ sudo gem install nokogiri -v '1.6.6.2' -- --use-system-libraries \
      --with-xml2-include=/usr/include/libxml2 --with-xml2-lib=/usr/lib
 ```
 
+#### macOS High Sierra
+
+```
+xcode-select --install
+brew install icu4c
+brew install libxml2
+sudo gem update --system
+sudo gem install charlock_holmes -- --with-icu-dir=/usr/local/opt/icu4c --with-cxxflags=\'-Wno-reserved-user-defined-literal -std=c++11\'
+sudo gem install pkg-config
+sudo gem install -n /usr/local/bin nokogiri -- --use-system-libraries
+sudo gem install -n /usr/local/bin gollum
+```
+
+Use `--no-ri` with `gem install` to avoid the long waiting.
+
 ### Using MacPorts package manager
 
 First install Ruby. Replace `<ruby-portname>` for the Ruby you wish to install and use (e.g. `ruby21` or `jruby`):
