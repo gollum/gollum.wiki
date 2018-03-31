@@ -1,4 +1,4 @@
-Gollum wikis can be run inside a Docker container on Windows, Mac or Linux. The following guide assumes minimal working knowledge of Docker.
+A Gollum wiki can be run inside a Docker container on Windows, Mac or Linux. The following guide assumes minimal working knowledge of Docker.
 Note that there are also some ready-to-use 3rd Party Docker images at docker Hub. See [below](#3rd-party-docker-images-at-docker-hub)
 
 ## Prerequisite: Docker
