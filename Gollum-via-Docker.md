@@ -103,3 +103,4 @@ There are a couple of [ready-to-use Gollum Docker Images to be found at Docker H
 * [heichblatt/gollum](https://hub.docker.com/r/heichblatt/gollum/): Gollum & Apache
 * [cloudogu/smeagol](https://github.com/cloudogu/smeagol): Gollum in JRuby, CAS, SCMManager, Support for Multiple Repos
 * [schnatterer/gollum-galore](https://hub.docker.com/r/schnatterer/gollum-galore/): Gollum & Caddy (Other Options: NGINX, Traefik); Alpine; HTTPS, HTTP2, GZIP, BasicAuth, etc. ; Openshift v3 Example;
+* [adtac/gollum-alpine](https://hub.docker.com/r/adtac/gollum-alpine/): Gollum in a simple alpine-based Docker image with nothing extra.
