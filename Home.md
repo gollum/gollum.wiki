@@ -318,5 +318,3 @@ There are some third party guides to add secure authentication to Gollum via Omn
 
 - [Installing Gollum with SSL authentication and Disqus comments on Ubuntu](https://projects.davidplanella.org/open-source/gollum-wiki-installation#adding-secure-authentication) by David Planella
 - [Gollum authentication guide](http://ronnieroller.com/Gollum) by Ronnie Roller
-
-![](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1528912307138&di=c3f7dd6000367d00400276f2a8f55185&imgtype=0&src=http%3A%2F%2Fpic.yesky.com%2FuploadImages%2F2016%2F223%2F00%2FVO87T8B8B38P.jpg)
