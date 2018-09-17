@@ -64,7 +64,7 @@ class MapGollum
 end
 
 # Rack::Handler does not work with Ctrl + C. Use Rack::Server instead.
-Rack::Server.new(:app => MapGollum.new(base_path), :Port => options['port'], :Host => options['bind']).start
+Rack::Server.new(:app => MapGollum.new('wiki'), :Port => options['port'], :Host => options['bind']).start
 ```
 
 **Please note:** when using this setup, the `run Precious::App` line from the example `config.ru` at the top of this page becomes superfluous.
