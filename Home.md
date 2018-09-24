@@ -85,7 +85,7 @@ Identical to linking internal files, but also supports several special attribute
 1. `[[image-url|alt=text]]`
     * Text to display when the image is not found.
 2. `[[image-url|frame]]`
-    * Tells Gollum to place the image in an `<iframe>`.
+    * Tells Gollum to place the image in a `<span class="frame">`.
 3. `[[image-url|align=position]]`
     * Tells Gollum to align the image in the given way. Position can be `left`, `center`, and `right`. Default: `left`.
 4. `[[image-url|float]]`
