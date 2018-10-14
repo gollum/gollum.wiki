@@ -249,7 +249,7 @@ Besides tags, Gollum provides another layer of its own markup - macros. The main
   * `full_path`: true or false. Whether to display the full path to each page, instead of just the relative path under `subdir`. Default: false.
 
 **Series**
-* Description: render `Next:` and `Previous:` links to navigate through a series of pages in the same directory. You can have a series of pages in a subdirectory named e.g. `steps_1.m d`, `steps_2.md`, `steps_3.md`. Just add ``<Series("steps")>>`` to them (or in the Header/Footer of course!) to generate links to the previous and following steps. This way you can easily generate, e.g., a step-wise user manual.
+* Description: render `Next:` and `Previous:` links to navigate through a series of pages in the same directory. You can have a series of pages in a subdirectory named e.g. `steps_1.md`, `steps_2.md`, `steps_3.md`. Just add ``<Series("steps_")>>`` to them (or in the Header/Footer of course!) to generate links to the previous and following steps. This way you can easily generate, e.g., a step-wise user manual.
 * Usage: `<<Series("prefix")>>`
   * Will look for all pages with name starting with "prefix", and link to the pages of the series that immediately precede and follow the current page (by page name, alphanumerically sorted).
 
