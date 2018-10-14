@@ -238,6 +238,20 @@ Besides tags, Gollum provides another layer of its own markup - macros. The main
 * Description: Prints a clickable TOC (all pages site wise)
 * Syntax: `<<GlobalTOC()>>` you can also override the title: `<<GlobalTOC("All pages")>>`
 
+**Navigation**
+* Description: Prints a clickable TOC (all pages under the indicated path, or the current page's path by default)
+* Examples:
+  * `<<Navigation()>>`
+  * `<<Navigation("My TOC", "subdir", true)>>`
+* Syntax: ``<<Navigation(title, subdir, full_path)>>``
+  * `title`: string, header above the printed TOC. Defaults to `"Navigate in the TOC"`.
+  * `subdir`: string, the subdirectory to list. Defaults to the current page's path.
+  * `full_path`: true or false. Whether to display the full path to each page, instead of just the relative path under `subdir`. Default: false.
+
+**Series**
+* Description: render `Next:` and `Previous:` links to navigate through a series of pages in the same directory. You can have a series of pages in a subdirectory named e.g. `steps_1.m d`, `steps_2.md`, `steps_3.md`. Just add ``<Series("steps")>>`` to them to generate links to the previous and following steps.
+* Usage: `<<Series("prefix")>>`
+  * Will look for all pages with name starting with "prefix", and link to the pages of the series that immediately precede and follow the current page (by page name, alphanumerically sorted).
 
 ## Custom Macros
 
