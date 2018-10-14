@@ -257,7 +257,7 @@ Besides tags, Gollum provides another layer of its own markup - macros. The main
 
 Each Macro must:
 
-1. Subclass the [abstract Macro class](https://github.com/gollum/gollum-lib).
+1. Subclass the [Macro class](https://github.com/gollum/gollum-lib/blob/master/lib/gollum-lib/macro.rb).
 2. Override the `render` method.
 3. Be registered in Gollum. Therefore:
     * either start Gollum with the `--config` option and put your custom Macro class in the `config.rb` file,
