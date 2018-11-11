@@ -22,3 +22,27 @@ module Gollum
   end
 end
 ```
+
+# Changing github-markup's default renderings settings 
+
+Apart from adding new custom rendering gems, you can also change the default settings that `github-markup` and `gollum` use.
+
+## Turning asciidoctor's safe mode on
+```ruby
+GitHub::Markup.markups.reject! {|_name, markup| markup.regexp.to_s == '(?-mix:adoc|asc(iidoc)?)' }
+
+GitHub::Markup.markup(:asciidoc, :asciidoctor, /adoc|asc(iidoc)?/, ["AsciiDoc"]) do |content|
+  Asciidoctor::Compliance.unique_id_start_index = 1
+  Asciidoctor.convert(content, :safe => :safe, :attributes => %w(showtitle=@ idprefix idseparator=- env=github env-github source-highlighter=html-pipeline))
+end
+```
+
+## Changing the kramdown rendering options
+
+As explained above, `kramdown` is the rendering gem that gollum uses out-of-the-box. See here for an [overview](https://kramdown.gettalong.org/options.html) of kramdown's options.
+
+```ruby
+    GitHub::Markup::Markdown::MARKDOWN_GEMS['kramdown'] = proc { |content|
+        Kramdown::Document.new(content, :input => "GFM", :auto_ids => false, :math_engine => nil, :smart_quotes => ["'", "'", '"', '"'].map{|char| char.codepoints.first}).to_html
+    } # This shows the defaults options for kramdown (on gollum 5.x), change the options hash to get the desired results.
+```
