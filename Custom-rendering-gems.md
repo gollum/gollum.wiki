@@ -23,7 +23,7 @@ module Gollum
 end
 ```
 
-# Changing github-markup's default renderings settings 
+# Changing github-markup's default rendering settings 
 
 Apart from adding new custom rendering gems, you can also change the default settings that `github-markup` and `gollum` use.
 
