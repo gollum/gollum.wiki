@@ -20,7 +20,7 @@ sudo gem install github-markdown
 
 ## Debian
 
-### Debian 9.0/8.8
+### Debian 9.7 - gem
 
 Install `gollum` system-wide as root:
 
@@ -28,12 +28,28 @@ Install `gollum` system-wide as root:
 apt install ruby ruby-dev build-essential zlib1g-dev libicu-dev
 gem install gollum
 ```
-### Debian legacy
-Install `gollum` system-wide.
+
+### Debian 9.7 - package
+
+Since version Debian 9, Gollum is packaged in Debian. To install `gollum` system-wide:
 ```
-apt-get install build-essential make ruby1.9.3 rubygems ruby-dev \
-    libicu-dev zlib1g-dev libicu-dev
-gem1.9.3 install gollum
+apt install ruby-gollum-lib
+```
+
+
+### Debian 8.11 - gem
+
+Since nokogiri requires Ruby version >= 2.3.0, we need to install the stable version of Ruby.
+
+```
+#Defaults to jessie for every other package
+echo 'APT::Default-Release "jessie";' | tee -a /etc/apt/apt.conf.d/00local
+#Point apt to a stretch repository
+echo "deb http://ftp.us.debian.org/debian stretch main" >> /etc/apt/sources.list.d/stretch.list
+apt update
+#Install the version of stretch of the following packages
+apt-get -t stretch install ruby ruby-dev build-essential zlib1g-dev libicu-dev
+gem install gollum
 ```
 
 :information_source: Alternatively prefix each command with `sudo` if you've configured `sudo` on your debian machine.
