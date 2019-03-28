@@ -29,7 +29,7 @@ This option overrides the metadata syntax.
 ### Custom titles via the metadata syntax
 
 The syntax:
-```
+``
 <!-- --- title: My page title -->
 ```
 
