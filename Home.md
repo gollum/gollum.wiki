@@ -13,7 +13,7 @@
 
 By default, a page's title will be its file path, relative to repository root (or page file dir), without extension (e.g. `/mordor/Sauron`).
 
-### Custom titles via CLI
+### Custom titles via CLI1
 
 If you start Gollum with the `--h1-title` option, then the first `<h1>` header on the page will be used. So, for example, this markdown page:
 
