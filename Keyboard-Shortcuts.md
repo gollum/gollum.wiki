@@ -1,0 +1,9 @@
+This page documents hotkeys that gollum defines on various pages:
+
+### Page View
+
+* `e` will take you to the edit view
+
+### Edit View
+
+* `Cmd/Ctrl-S` saves the page
