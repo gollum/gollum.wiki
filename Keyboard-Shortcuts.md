@@ -1,4 +1,4 @@
-This page documents hotkeys that gollum defines on various pages:
+This page documents hotkeys that gollum defines on various pages. If you'd like to suggest more hotkeys, please open an issue!
 
 ### Page View
 
