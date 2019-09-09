@@ -187,7 +187,7 @@ The block must be enclosed with three backticks.
 
 ## Fenced code blocks (Kramdown style)
 
-Naturally, all pages can benefit from this syntax. Example:
+This syntax is available on Markdown pages when using the default kramdown renderer.
 
     ~~~~~~~~
     Here comes some code.
