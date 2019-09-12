@@ -7,3 +7,4 @@ This page documents hotkeys that gollum defines on various pages. If you'd like 
 ### Edit View
 
 * `Cmd/Ctrl-S` saves the page
+* `Ctr-Shift-P` toggles between the Preview and Edit panes
