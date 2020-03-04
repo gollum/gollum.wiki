@@ -1,3 +1,3 @@
 Testing
-* [Gugel](www.google.com)
-* [Fesbuk](www.facebook.com)
+* [Gugel](https://www.google.com)
+* [Fesbuk](https://www.facebook.com)
