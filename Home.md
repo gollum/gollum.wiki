@@ -83,7 +83,24 @@ To link to a specific section in a file, use `[[Page.md#gollum]]`. Previously, t
 #boromir-1
 #ecthelion-1 
 ```
+### Linking internal pages
 
+The following tag will create a link to another Gollum page:
+
+```
+[[Bilbo Baggins]]
+```
+
+Or to disambiguate:
+
+```
+[[Bilbo Baggins.md]]
+[[Bilbo Baggins.rst]]
+```
+
+If the page is not in the same directory, specify either a relative or an absolute link, e.g. `[[path/to/Bilbo]]` or `[[/path/to/Bilbo]]`.
+
+In previous versions of gollum, there were various limitations regarding filenames and internal linking that have been removed in version 5.0. See [here](https://github.com/gollum/gollum/wiki/5.0-release-notes#filename-handling) for an overview of the changes.
 
 ### Linking external resources
 
@@ -118,25 +135,6 @@ All of these attributes can be combined together simply by separating them with 
 
 1. `[[image-url|frame, alt=text]]`
     * Tells Gollum to place the image in a `<span class="frame"> **and** uses the `alt`'s text as its caption.
-
-### Linking internal pages
-
-The following tag will create a link to another Gollum page:
-
-```
-[[Bilbo Baggins]]
-```
-
-Or to disambiguate:
-
-```
-[[Bilbo Baggins.md]]
-[[Bilbo Baggins.rst]]
-```
-
-The referenced page may exist anywhere in the git repository. Gollum will search for it and link the first such page that it finds. You can, however, also specify an exact (relative or absolute) link, e.g. [[path/to/Bilbo]].
-
-In previous versions of gollum, there were various limitations regarding filenames and internal linking that have been removed in version 5.0. See [here](https://github.com/gollum/gollum/wiki/5.0-release-notes#filename-handling) for an overview of the changes.
 
 ## Include tag
 
