@@ -21,5 +21,3 @@ For example,
 ```
 
 will not work because Gollum's philosophy at the moment is to provide its own facilities for things like this. In this very case, Gollum provides its own [include directive](https://github.com/gollum/gollum/wiki#include-tag).
-
-## TODO: more and more limitations
