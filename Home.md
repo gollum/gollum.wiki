@@ -2,10 +2,10 @@
 1. [Setting page titles](#page-titles)
 1. [Using subpages](#subpages)
 1. [Page sanitization (security note)](#page-sanitization)
-1. [Gollum tag reference](#tags)
-1. [Gollum code block reference](#code-blocks)
-1. [Gollum macro reference](#macros)
-1. [Gollum diagram reference](#diagrams)
+1. [Gollum tags](#tags)
+1. [Gollum code blocks](#code-blocks)
+1. [Gollum macros](#macros)
+1. [Gollum diagrams](#diagrams)
 1. [Integrating mathematics](#mathematics)
 1. [Authentication](#authentication)
 
@@ -119,17 +119,7 @@ The following tag will create a link to another Gollum page:
 [[cannonical-page-filename]]
 ```
 
-Canonical page filename is the page's filename, but after applying these rules:
-* Extension is tossed away.
-* Spaces (U+0020) are replaced with dashes (U+002D).
-* Forward slashes (U+002F) are replaced with dashes (U+002D).
-
-**Examples:**
-* `[[J. R. R. Tolkien]]` will reference the `J.-R.-R.-Tolkien.ext` page
-* `[[Movies / The Hobbit]]` will reference the `Movies---The-Hobbit.ext` page
-* `[[モルドール]]` will reference the `モルドール.ext` page
-
-The referenced page may exist anywhere in the git repository. Gollum will search for it and link the first such page that it finds.
+The referenced page may exist anywhere in the git repository. Gollum will search for it and link the first such page that it finds. You can, however, also specify an exact link, e.g. [[path/to/Bilbo]].
 
 ## Include tag
 
@@ -270,18 +260,6 @@ For example, look at the implementation of the [AllPages Macro](https://github.c
 * If you have an idea for a useful Macro, please consider creating an issue for [gollum](https://github.com/gollum/gollum).
 
 # DIAGRAMS
-
-## Sequence diagrams
-
-Gollum can render sequence diagrams from source on a page. Courtesy of [WebSequenceDiagrams](http://www.websequencediagrams.com). For example:
-```
-{{{{{{ blue-modern
-    alice->bob: Test
-    bob->alice: Test response
-}}}}}}
-```
-
-You can replace the `blue-modern` style with any other supported style. Open the link above to discover what styles are available.
 
 ## PlantUML diagrams
 
