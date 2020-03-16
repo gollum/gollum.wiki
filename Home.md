@@ -231,38 +231,17 @@ In this case, the `/lib/gollum/app.rb` file will be included in the page, and sy
 # MACROS
 
 Besides tags, Gollum provides another layer of its own markup - macros. The main differences are:
+
 * Tags are all predefined and can not be customized. Macros can be customized and you can even create your own.
 * Different syntax.
 
 ## Default Macros
 
-**AllPages**  
-* Description: Prints a list of all wiki pages.
-* Syntax: `<<AllPages()>>`
-* Result (example): `<ul id="pages"><li>AllPagesMacroPage</li></ul>`
-
-**GlobalTOC**
-* Description: Prints a clickable TOC (all pages site wise)
-* Syntax: `<<GlobalTOC()>>` you can also override the title: `<<GlobalTOC("All pages")>>`
-
-**Navigation**
-* Description: Prints a clickable TOC (of all pages under the indicated path, or under the current page's path by default)
-* Examples:
-  * `<<Navigation()>>`
-  * `<<Navigation("My TOC", "subdir", true)>>`
-* Syntax: ``<<Navigation(title, subdir, full_path)>>``
-  * `title`: string, header above the printed TOC. Defaults to `"Navigate in the TOC"`.
-  * `subdir`: string, the subdirectory to list. Defaults to the current page's path.
-  * `full_path`: true or false. Whether to display the full path to each page, instead of just the relative path under `subdir`. Default: false.
-
-**Series**
-* Description: render `Next:` and `Previous:` links to navigate through a series of pages in the same directory. You can have a series of pages in a subdirectory named e.g. `steps_1.md`, `steps_2.md`, `steps_3.md`. Just add ``<Series("steps_")>>`` to them (or in the Header/Footer of course!) to generate links to the previous and following steps. This way you can easily generate, e.g., a step-wise user manual.
-* Usage: `<<Series("prefix")>>`
-  * Will look for all pages with name starting with "prefix", and link to the pages of the series that immediately precede and follow the current page (by page name, alphanumerically sorted).
+See [here](https://github.com/gollum/gollum/wiki/Standard-Macros) for a list of macros that gollum supports out of the box!
 
 ## Custom Macros
 
-Each Macro must:
+You can create your own custom macros for gollum-lib. Each Macro must:
 
 1. Subclass the [Macro class](https://github.com/gollum/gollum-lib/blob/master/lib/gollum-lib/macro.rb).
 2. Override the `render` method.
