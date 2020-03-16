@@ -98,7 +98,7 @@ Or to disambiguate:
 [[Bilbo Baggins.rst]]
 ```
 
-If the page is not in the same directory, specify either a relative or an absolute link, e.g. `[[path/to/Bilbo]]` or `[[/path/to/Bilbo]]`.
+If the page is not in the same directory, specify either a relative or an absolute link, e.g. `[[path/to/Bilbo]]` or `[[/path/to/Bilbo]]`. (Gollum will first try to resolve the link to a page in the same directory as the page you're linking from, and failing that, will try to resolve the link as an absolute path.)
 
 In previous versions of gollum, there were various limitations regarding filenames and internal linking that have been removed in version 5.0. See [here](https://github.com/gollum/gollum/wiki/5.0-release-notes#filename-handling) for an overview of the changes.
 
