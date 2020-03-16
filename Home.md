@@ -5,8 +5,11 @@
 1. [Gollum tags](#tags)
 1. [Gollum code blocks](#code-blocks)
 1. [Gollum macros](#macros)
+1. [Page Metadata](#metadata)
 1. [Gollum diagrams](#diagrams)
 1. [Integrating mathematics](#mathematics)
+1. [Bibliographies, citations, and footnotes](#bibliographies-citations-and-footnotes)
+1. [CriticMarkup](#CriticMarkup-Annotations)
 1. [Authentication](#authentication)
 
 # PAGE TITLES
@@ -26,14 +29,14 @@ will be rendered with the `This is my title` page title. The first header render
 
 This option overrides the metadata syntax.
 
-### Custom titles via the metadata syntax
+### Metadata titles
 
 The syntax:
-```
-<!-- --- title: My page title -->
-```
+---
+title: My Overriden Title
+---
 
-Note that the metadata must be the first piece of text on the page.
+Note that the YAML metadata must be the first piece of text on the page. See the [metadata](#metadata) for more info on metadata.
 
 # SUBPAGES
 
@@ -43,20 +46,13 @@ Gollum allows you to add a header, sidebar and footer to pages. They will most p
 2. Sidebar files are named `_Sidebar.ext`, where `ext` is one of the supported formats' extensions.
 3. Footer files are named `_Footer.ext`, where `ext` is one of the supported formats' extensions.
 
+Using the `--template-page` option, you can also use `_Template` file that will be used as the template for creating new pages. You can have different `_Template` files in different directories.
+
 # PAGE SANITIZATION
 
-For security and compatibility reasons, Gollum pages may not contain custom CSS, JavaScript, and potentially dangerous or unknown HTML markup. They will be stripped from the generated HTML. See the [Security](https://github.com/gollum/gollum/wiki/Security#page-sanitization) page for more information.
+For security and compatibility reasons, Gollum pages may not contain custom CSS, JavaScript, and potentially dangerous or unknown HTML markup. They will be stripped from the generated HTML. See the [Security](https://github.com/gollum/gollum/wiki/Security) page for more information.
 
 # TAGS
-
-Gollum's tags have been made to resemble the tags of other markups, especially MediaWiki. The basic syntax is:
-```
-[[tag]]
-```
-
-Some tags will accept attributes which are separated by pipe symbols. Some attributes must precede the tag and some must follow it:
-* `[[prefix-attribute|tag]]`
-* `[[tag|suffix-attribute]]`
 
 ## Link tag
 
@@ -64,13 +60,36 @@ The link tag creates a clickable link to a resource. It has two forms:
 * `[[linked-resource]]` - the created link's text will be equal to the resource's text
 * `[[link-text|linked-resource]]` - the created link's text will be `link-text`
 
+### Anchors
+
+To link to a specific section in a file, use `[[Page.md#gollum]]`. Previously, the anchors would get very large because, in order to guarantee that every anchor was unique, they would include the headers above it, e.g. `#main-header_sub-header_sub-sub-header`. Instead, gollum now generates anchors according to the same scheme as GitHub:
+
+```markdown
+# Ecthelion
+
+## Boromir
+
+## Faramir
+
+# Boromir
+
+## Ecthelion
+```
+...generates these anchors:
+```
+#ecthelion
+#boromir
+#faramir
+#boromir-1
+#ecthelion-1 
+```
+
+
 ### Linking external resources
 
 Examples:
 * `[[http://example.com]]`
 * `[[link-text|http://example.com/pdfs/gollum.pdf]]`
-
-Allowed URL protocols are listed [here](https://github.com/gollum/gollum/wiki/Security#allowed-url-protocols).
 
 ### Linking internal files (not images or pages)
 
@@ -95,31 +114,29 @@ Identical to linking internal files, but also supports several special attribute
 6. `[[image-url|width=value]]`
     * Set maximum width for the image. Values must be specified either with `px` or `em` unit.
 
-All of these attributes can be combined together simply by separating them with pipes.
+All of these attributes can be combined together simply by separating them with commas. (**Note**: [in older versions of gollum](https://github.com/gollum/gollum/wiki/5.0-release-notes#image-options), < 5.0, the separator used to be a pipe symbol). For example:
 
-**Special behaviour:**
-
-1. `[[image-url|frame|alt=text]]`
+1. `[[image-url|frame, alt=text]]`
     * Tells Gollum to place the image in a `<span class="frame"> **and** uses the `alt`'s text as its caption.
-
-**TODO:**  
-By default text will fill up all the space around the image. To control how
-much should show up use this tag to stop and start a new block so that
-additional content doesn't fill in.
-
-```
-[[_]]
-```
 
 ### Linking internal pages
 
 The following tag will create a link to another Gollum page:
 
 ```
-[[cannonical-page-filename]]
+[[Bilbo Baggins]]
 ```
 
-The referenced page may exist anywhere in the git repository. Gollum will search for it and link the first such page that it finds. You can, however, also specify an exact link, e.g. [[path/to/Bilbo]].
+Or to disambiguate:
+
+```
+[[Bilbo Baggins.md]]
+[[Bilbo Baggins.rst]]
+```
+
+The referenced page may exist anywhere in the git repository. Gollum will search for it and link the first such page that it finds. You can, however, also specify an exact (relative or absolute) link, e.g. [[path/to/Bilbo]].
+
+In previous versions of gollum, there were various limitations regarding filenames and internal linking that have been removed in version 5.0. See [here](https://github.com/gollum/gollum/wiki/5.0-release-notes#filename-handling) for an overview of the changes.
 
 ## Include tag
 
@@ -259,6 +276,73 @@ For example, look at the implementation of the [AllPages Macro](https://github.c
 * If you have created a useful Macro, please consider making a pull request to [gollum-lib](https://github.com/gollum/gollum-lib). 
 * If you have an idea for a useful Macro, please consider creating an issue for [gollum](https://github.com/gollum/gollum).
 
+# METADATA
+
+Gollum supports the use of YAML front matter, just as in e.g. [jekyll](https://jekyllrb.com/docs/frontmatter/). (In versions < 5.0, Gollum supported its own metadata syntax, which has been discontinued.)
+
+Use the following syntax at the start of your document:
+
+```
+---
+key: value
+---
+# Rest of the document here
+```
+
+Or you can close the YAML block with `...` instead of `---`.
+
+### Gollum-predefined keys
+
+Gollum looks for certain predefined keys in your YAML front matter to customize certain settings:
+* `title`: see [above](#metadata-titles)
+* `display_metadata`: set to `false` in order to stop the front matter from being rendered when viewing your page (see [Rendering front matter](#rendering-front-matter).
+* `header_enum`: see [Header counting](#Enable-header-counting)
+* ...more may be added in the future!
+
+### Global metadata
+
+You can also set global metadata for the wiki, which will be merged into each page's specific metadata. This way you can easily enable some settings for each page on the wiki. If a metada key is defined on the page it will override the same key in the global metadata. To use this, just define the `:metadata` key for your options hash when using a `config.rb`:
+
+```ruby
+Precious::App.set(:wiki_options, { :metadata => {'foo' => 'This will show up as metadata on each page!'} })
+```
+
+### Rendering front matter
+
+By default, gollum renders YAML front matter at the start of the page in a table, [similar to github](https://github.com/blog/1647-viewing-yaml-metadata-in-your-documents). This will look as follows:
+
+![YAML Frontmatter Preview](https://cloud.githubusercontent.com/assets/147111/24830034/04200f4e-1c7e-11e7-80f6-eea8b8a91a05.png)
+
+However, gollum will **not** render the table when the only keywords used in the front matter are `title` and `header_enum`, i.e. when the front matter is used **only** [to override the page's titel](#custom-titles) or to [enable header counting](#enabling-header-counting).
+
+If you do not wish front matter to be displayed in this matter, there are two options:
+* disable globally by running gollum with the `--no-display-metadata` command line option
+  * or equivalently, by setting the wiki option `:display_metadata` in your `config.rb` to `false`
+* disable on a per-page basis:
+  * simply set `display_metadata: false` in your front matter!
+
+### Enabling header counting
+
+Using YAML frontmatter, you can enable header counting on a page. For instance:
+
+```
+---
+header_enum: true
+---
+```
+Result:
+<img width="722" alt="screen shot 2018-10-15 at 01 19 42" src="https://user-images.githubusercontent.com/147111/46923576-d4568580-d019-11e8-9441-257edc3bfe8c.png">
+
+But it is also possible to specify another counter style, e.g. lower-roman, upper-alpha, etc. See [here](https://www.w3.org/TR/css-counter-styles-3/#predefined-counters) for a list of valid values. Example:
+
+```
+---
+header_enum: 'tibetan'
+---
+```
+Result:
+<img width="696" alt="screen shot 2018-10-15 at 01 19 28" src="https://user-images.githubusercontent.com/147111/46923578-e1737480-d019-11e8-95dc-c28416423082.png">
+
 # DIAGRAMS
 
 ## PlantUML diagrams
@@ -299,6 +383,14 @@ By default, Gollum uses the `TeX-AMS-MML_HTMLorMML` config with the `autoload-al
 
 **Notes:**
 * When using the `Org-mode` markup, you will have to wrap display math blocks in `#+BEGIN_HTML ... #+END_HTML` blocks.
+
+# Bibliographies, citations, and footnotes.
+
+Gollum comes with support for BibTeX bibliographies, as well as citations and footnotes in Markdown documents. Read more [here](https://github.com/gollum/gollum/wiki/BibTeX-and-Citations).
+
+# CriticMarkup Annotations
+
+Gollum now supports [CriticMarkup](http://criticmarkup.com/) annotations to suggest deletions or additions and add comments. The editor features new minibuttons for CriticMarkup-related actions.
 
 # Authentication
 
