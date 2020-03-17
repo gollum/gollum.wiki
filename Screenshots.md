@@ -64,7 +64,6 @@ For example, when working with ECG data, the format utilizes the header and anno
 - The WFDB format is generally used for ECG records - however, it can extend to other data formats.
 - A possible alternative to the WFDB record format is the European Data Format+ (EDF+) [@garciamartinezLoadingPlottingFiltering2017].
 
----
-```
-
 ### **References:** 
+
+```
