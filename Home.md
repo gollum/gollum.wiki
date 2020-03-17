@@ -1,3 +1,5 @@
+Welcome to the Gollum wiki! See the documentation below, or view [screenshots](Screenshots) of some of Gollum's features.
+
 ### Navigate this page:
 1. [Setting page titles](#page-titles)
 1. [Using subpages](#subpages)
