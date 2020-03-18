@@ -12,6 +12,7 @@ Welcome to the Gollum wiki! See the documentation below, or view [screenshots](S
 1. [Integrating mathematics](#mathematics)
 1. [Bibliographies, citations, and footnotes](#bibliographies-citations-and-footnotes)
 1. [CriticMarkup](#CriticMarkup-Annotations)
+1. [Redirects](#redirects)
 1. [Authentication](#authentication)
 
 # PAGE TITLES
@@ -373,6 +374,18 @@ Gollum comes with support for BibTeX bibliographies, as well as citations and fo
 # CriticMarkup Annotations
 
 Gollum now supports [CriticMarkup](http://criticmarkup.com/) annotations to suggest deletions or additions and add comments. The editor features new minibuttons for CriticMarkup-related actions.
+
+# Redirects
+
+Gollum supports redirects: after a page is renamed, visiting the old page will automatically send you to the new location. This works via a YAML file called `.redirects.gollum` which should be located in and committed to the root of the gollum repository. Redirects are automatically added after page renames. They may also be added manually by adding entries to the YAML file directly. The format is a straightforward hash with format `old_path: new_path`:
+```yaml
+---
+Home.old.md: Home.md
+subdir/Home.md: Home.md
+tobemoved.md: wastobemoved.md
+```
+
+This feature is enabled by default. Setting `:redirects_enabled` to false in `config.rb` will disable this feature.
 
 # Authentication
 
