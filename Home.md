@@ -314,8 +314,7 @@ Using YAML frontmatter, you can enable header counting on a page. For instance:
 header_enum: true
 ---
 ```
-Result:
-<img width="722" alt="screen shot 2018-10-15 at 01 19 42" src="https://user-images.githubusercontent.com/147111/46923576-d4568580-d019-11e8-9441-257edc3bfe8c.png">
+See the result [here](Screenshots#numbered-headings-roman)
 
 But it is also possible to specify another counter style, e.g. lower-roman, upper-alpha, etc. See [here](https://www.w3.org/TR/css-counter-styles-3/#predefined-counters) for a list of valid values. Example:
 
@@ -324,8 +323,7 @@ But it is also possible to specify another counter style, e.g. lower-roman, uppe
 header_enum: 'tibetan'
 ---
 ```
-Result:
-<img width="696" alt="screen shot 2018-10-15 at 01 19 28" src="https://user-images.githubusercontent.com/147111/46923578-e1737480-d019-11e8-95dc-c28416423082.png">
+See the result [here](Screenshots#numbered-headings-tibetan)
 
 # DIAGRAMS
 
