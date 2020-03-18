@@ -280,7 +280,7 @@ Or you can close the YAML block with `...` instead of `---`.
 Gollum looks for certain predefined keys in your YAML front matter to customize certain settings:
 * `title`: see [above](#metadata-titles)
 * `display_metadata`: set to `false` in order to stop the front matter from being rendered when viewing your page (see [Rendering front matter](#rendering-front-matter).
-* `header_enum`: see [Header counting](#Enable-header-counting)
+* `header_enum`: see [Header counting](#enabling-header-counting)
 * ...more may be added in the future!
 
 ### Global metadata
@@ -314,7 +314,7 @@ Using YAML frontmatter, you can enable header counting on a page. For instance:
 header_enum: true
 ---
 ```
-See the result [here](Screenshots#numbered-headings-roman)
+See the result [here](Screenshots#roman).
 
 But it is also possible to specify another counter style, e.g. lower-roman, upper-alpha, etc. See [here](https://www.w3.org/TR/css-counter-styles-3/#predefined-counters) for a list of valid values. Example:
 
@@ -323,7 +323,7 @@ But it is also possible to specify another counter style, e.g. lower-roman, uppe
 header_enum: 'tibetan'
 ---
 ```
-See the result [here](Screenshots#numbered-headings-tibetan)
+See the result [here](Screenshots#tibetan).
 
 # DIAGRAMS
 
