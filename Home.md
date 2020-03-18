@@ -62,6 +62,29 @@ The link tag creates a clickable link to a resource. It has two forms:
 * `[[linked-resource]]` - the created link's text will be equal to the resource's text
 * `[[link-text|linked-resource]]` - the created link's text will be `link-text`
 
+### Linking internal pages
+
+The following tag will create a link to another Gollum page:
+
+```
+[[Bilbo Baggins]]
+```
+
+Or to disambiguate:
+
+```
+[[Bilbo Baggins.md]]
+[[Bilbo Baggins.rst]]
+```
+
+Gollum's links resolve in the following way:
+* a link `[[Foo]]` will try to find a matching page `Foo` **in the same directory as the linking page**.
+* If you have a file `Foo` in your repository root, and want to link to it from a page inside a subdirectory (e.g. `Subir/Bar`), use an absolute path: `[[/Foo]]`.
+
+In previous versions of gollum, there were various limitations regarding filenames and internal linking that have been removed in version 5.0. See [here](https://github.com/gollum/gollum/wiki/5.0-release-notes#filename-handling) for an overview of the changes.
+
+Note that you can also use whatever link syntax is used by a page's markup language. For example, on a Markdown page, you can use `[link text](href)` style pages. But these will be handled **by the markup rendering gem, and not by gollum**.
+
 ### Anchors
 
 To link to a specific section in a file, use `[[Page.md#gollum]]`. Previously, the anchors would get very large because, in order to guarantee that every anchor was unique, they would include the headers above it, e.g. `#main-header_sub-header_sub-sub-header`. Instead, gollum now generates anchors according to the same scheme as GitHub:
@@ -85,24 +108,6 @@ To link to a specific section in a file, use `[[Page.md#gollum]]`. Previously, t
 #boromir-1
 #ecthelion-1 
 ```
-### Linking internal pages
-
-The following tag will create a link to another Gollum page:
-
-```
-[[Bilbo Baggins]]
-```
-
-Or to disambiguate:
-
-```
-[[Bilbo Baggins.md]]
-[[Bilbo Baggins.rst]]
-```
-
-If the page is not in the same directory, specify either a relative or an absolute link, e.g. `[[path/to/Bilbo]]` or `[[/path/to/Bilbo]]`. (Gollum will first try to resolve the link to a page in the same directory as the page you're linking from, and failing that, will try to resolve the link as an absolute path.)
-
-In previous versions of gollum, there were various limitations regarding filenames and internal linking that have been removed in version 5.0. See [here](https://github.com/gollum/gollum/wiki/5.0-release-notes#filename-handling) for an overview of the changes.
 
 ### Linking external resources
 
