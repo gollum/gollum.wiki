@@ -2,6 +2,7 @@ Based on the 5.x release.
 
 1. [Emojis](#emojis)
 1. [Citations](#citations)
+1. [Numbered Headings](#numbered-headings)
 
 # Emojis
 
