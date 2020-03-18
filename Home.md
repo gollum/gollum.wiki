@@ -7,7 +7,7 @@ Welcome to the Gollum wiki! See the documentation below, or view [screenshots](S
 1. [Gollum tags](#tags)
 1. [Gollum code blocks](#code-blocks)
 1. [Gollum macros](#macros)
-1. [Page Metadata](#metadata)
+1. [YAML Metadata for Pages](#metadata)
 1. [Gollum diagrams](#diagrams)
 1. [Integrating mathematics](#mathematics)
 1. [Bibliographies, citations, and footnotes](#bibliographies-citations-and-footnotes)
@@ -35,9 +35,12 @@ This option overrides the metadata syntax.
 ### Metadata titles
 
 The syntax:
+
+```yaml
 ---
 title: My Overriden Title
 ---
+```
 
 Note that the YAML metadata must be the first piece of text on the page. See the [metadata](#metadata) for more info on metadata.
 
