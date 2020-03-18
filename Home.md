@@ -42,7 +42,7 @@ title: My Overriden Title
 ---
 ```
 
-Note that the YAML metadata must be the first piece of text on the page. See the [metadata](#metadata) for more info on metadata.
+Note that the YAML metadata must be the first piece of text on the page. See [Metadata](#metadata) for more info.
 
 # SUBPAGES
 
