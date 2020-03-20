@@ -151,7 +151,7 @@ All of these attributes can be combined together simply by separating them with 
 
 As opposed to the link tag, this one is dedicated to pages, has a special syntax and includes a page into another, rather than linking it:
 ```
-[[include:cannonical-page-filename]]
+[[include:path-to-page]]
 ```
 
 ## Table-of-contents (TOC) tag
