@@ -13,6 +13,8 @@ That will cover the most basic installation on a local machine. If you are plann
 
 :information_source: On Ubuntu 14.04 LTS, the Ruby packages to install are `ruby1.9.1` and `ruby1.9.1-dev`
 
+:information_source: You may also need `apt-get install zlib1g zlib1g-dev libicu-dev`(on WSL2/Ubuntu 18.04.4 LTS)
+
 :information_source: You might also need to manually install `github-markdown` (e.g. if markdown tables don't render properly. See [this issue](https://github.com/gollum/gollum/issues/907) for more explanation):
 ```
 sudo gem install github-markdown
