@@ -1,6 +1,7 @@
 Welcome to the Gollum wiki! See the documentation below, or view [screenshots](Screenshots) of some of Gollum's features.
 
 ### Navigate this page:
+1. [Hotkeys](#hotkeys)
 1. [Setting page titles](#page-titles)
 1. [Using subpages](#subpages)
 1. [Page sanitization (security note)](#page-sanitization)
@@ -14,6 +15,16 @@ Welcome to the Gollum wiki! See the documentation below, or view [screenshots](S
 1. [CriticMarkup](#CriticMarkup-Annotations)
 1. [Redirects](#redirects)
 1. [Authentication](#authentication)
+
+# HOTKEYS
+
+### On a Page
+
+* `e`: Edit the Page
+
+### In the Editor:
+* `Ctrl/Cmd-S`: Save
+* `Ctrl-Shift-P`: Toggle Preview
 
 # PAGE TITLES
 
