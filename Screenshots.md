@@ -1,8 +1,19 @@
 Based on the 5.x release.
 
+1. [General functions](#general)
 1. [Emojis](#emojis)
 1. [Citations](#citations)
 1. [Numbered Headings](#numbered-headings)
+
+# General
+
+### Viewing and Editing Pages
+
+![](https://user-images.githubusercontent.com/147111/77331201-b1f18d00-6d20-11ea-91ba-733e130f79ae.gif)
+
+### Overview, History, Compare Views
+
+
 
 # Emojis
 
