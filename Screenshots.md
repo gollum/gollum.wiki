@@ -13,7 +13,7 @@ Based on the 5.x release.
 
 ### Overview, History, Latest Changes, Compare Views
 
-![Untitled3](https://user-images.githubusercontent.com/147111/77332053-d26e1700-6d21-11ea-9c4c-c1068855c604.gif)
+![Untitled3](https://user-images.githubusercontent.com/147111/77332452-5b854e00-6d22-11ea-8944-a69c9058974f.gif)
 
 # Emojis
 
