@@ -11,9 +11,9 @@ Based on the 5.x release.
 
 ![](https://user-images.githubusercontent.com/147111/77331201-b1f18d00-6d20-11ea-91ba-733e130f79ae.gif)
 
-### Overview, History, Compare Views
+### Overview, History, Latest Changes, Compare Views
 
-
+![Untitled3](https://user-images.githubusercontent.com/147111/77332053-d26e1700-6d21-11ea-9c4c-c1068855c604.gif)
 
 # Emojis
 
