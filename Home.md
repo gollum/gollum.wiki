@@ -390,6 +390,8 @@ Gollum comes with support for BibTeX bibliographies, as well as citations and fo
 
 Gollum now supports [CriticMarkup](http://criticmarkup.com/) annotations to suggest deletions or additions and add comments. The editor features new minibuttons for CriticMarkup-related actions.
 
+![Screen Shot 2020-03-23 at 17 53 01](https://user-images.githubusercontent.com/571173/77343164-8f1ba480-6d31-11ea-891f-b548345f387d.png)
+
 # Redirects
 
 Gollum supports redirects: after a page is renamed, visiting the old page will automatically send you to the new location. This works via a YAML file called `.redirects.gollum` which should be located in and committed to the root of the gollum repository. Redirects are automatically added after page renames. They may also be added manually by adding entries to the YAML file directly. The format is a straightforward hash with format `old_path: new_path`:
