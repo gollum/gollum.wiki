@@ -3,6 +3,7 @@ Based on the 5.x release.
 1. [General functions](#general)
 1. [Emojis](#emojis)
 1. [Citations](#citations)
+1. [Math](#math)
 1. [Numbered Headings](#numbered-headings)
 
 # General
@@ -79,6 +80,10 @@ For example, when working with ECG data, the format utilizes the header and anno
 ### **References:** 
 
 ```
+
+# Math
+
+![Untitled4](https://user-images.githubusercontent.com/147111/77332750-ba4ac780-6d22-11ea-92b3-7bd2c68a2cc2.gif)
 
 # Numbered Headings
 
