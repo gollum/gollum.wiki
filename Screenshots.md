@@ -4,6 +4,7 @@ Based on the 5.x release.
 1. [Emojis](#emojis)
 1. [Citations](#citations)
 1. [Math](#math)
+1. [CriticMarkup Annotations](#criticmarkup)
 1. [Numbered Headings](#numbered-headings)
 
 # General
@@ -84,6 +85,10 @@ For example, when working with ECG data, the format utilizes the header and anno
 # Math
 
 ![Untitled4](https://user-images.githubusercontent.com/147111/77332750-ba4ac780-6d22-11ea-92b3-7bd2c68a2cc2.gif)
+
+# CriticMarkup
+
+![Screen Shot 2020-03-23 at 17 53 01](https://user-images.githubusercontent.com/571173/77343164-8f1ba480-6d31-11ea-891f-b548345f387d.png)
 
 # Numbered Headings
 
