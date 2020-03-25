@@ -5,6 +5,7 @@ Based on the 5.x release.
 1. [Citations](#citations)
 1. [Math](#math)
 1. [CriticMarkup Annotations](#criticmarkup)
+1. [Right To Left Languages](#right-to-left-languages)
 1. [Numbered Headings](#numbered-headings)
 
 # General
@@ -89,6 +90,10 @@ For example, when working with ECG data, the format utilizes the header and anno
 # CriticMarkup
 
 ![Screen Shot 2020-03-23 at 17 53 01](https://user-images.githubusercontent.com/571173/77343164-8f1ba480-6d31-11ea-891f-b548345f387d.png)
+
+# Right To Left Languages
+
+![RTL](https://user-images.githubusercontent.com/147111/77576265-37b63980-6ed5-11ea-8b77-faf26429c8eb.gif)
 
 # Numbered Headings
 
