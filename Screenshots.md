@@ -9,7 +9,7 @@ Based on the 5.x release.
 
 # General
 
-### Viewing and Editing Pages
+### Viewing and Editing Pages, GlobalTOC Macro
 
 ![](https://user-images.githubusercontent.com/147111/77331201-b1f18d00-6d20-11ea-91ba-733e130f79ae.gif)
 
