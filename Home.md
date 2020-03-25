@@ -15,6 +15,7 @@ Welcome to the Gollum wiki! See the documentation below, or view [screenshots](S
 1. [CriticMarkup](#CriticMarkup-Annotations)
 1. [Redirects](#redirects)
 1. [Authentication](#authentication)
+1. [Miscellaneous Features](#miscellaneous-features)
 
 # HOTKEYS
 
@@ -414,3 +415,8 @@ There are some third party guides to add secure authentication to Gollum via Omn
 
 - [Installing Gollum with SSL authentication and Disqus comments on Ubuntu](https://projects.davidplanella.org/open-source/gollum-wiki-installation#adding-secure-authentication) by David Planella
 - [Gollum authentication guide](http://ronnieroller.com/Gollum) by Ronnie Roller
+
+# Miscellaneous Features
+
+* [[Right-to-Left Language Support|5.0 Release Notes#support-for-right-to-left-direction-text]]
+* [[Edit Sections|Screenshots#viewing-and-editing-pages-globaltoc-macro]]
