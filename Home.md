@@ -1,8 +1,5 @@
 Welcome to the Gollum wiki! See the documentation below, or view [screenshots](Screenshots) of some of Gollum's features.
 
-dad
-ddd
-
 ### Navigate this page:
 1. [Hotkeys](#hotkeys)
 1. [Setting page titles](#page-titles)
