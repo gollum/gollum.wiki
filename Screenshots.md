@@ -30,7 +30,7 @@ Based on the 5.x release.
 
 ![](https://user-images.githubusercontent.com/29561456/76886629-786bde00-6857-11ea-9334-0c4823ca4dd1.png)
 
-## Markup
+## Markup for achieving the above result for citations
 
 ```markdown
 ---
