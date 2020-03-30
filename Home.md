@@ -419,5 +419,5 @@ There are some third party guides to add secure authentication to Gollum via Omn
 # Miscellaneous Features
 
 * [[Right To Left Language Support|5.0 Release Notes#support-for-right-to-left-direction-text]] (RTL)
-* [[Edit Sections|Screenshots#viewing-and-editing-pages-globaltoc-macro]]
+* [[Edit Sections|5.0-release-notes#editable-sections]] | [[Screenshot|Screenshots#viewing-and-editing-pages-globaltoc-macro]]
 * [[RSS Feed|5.0-release-notes#rss-feed]]
