@@ -8,7 +8,7 @@ The [rugged](https://github.com/libgit2/rugged) adapter is currently the default
 
 This adapter uses [RJGit](https://github.com/repotag/rjgit), a JRuby wrapper library for JGit. With this adapter, it is possible to run gollum on JRuby (and so also, e.g., on Windows). This is not possible with the default rugged adapter, because that uses Ruby C-extensions (which is problematic on JRuby). This adapter is the default when using JRuby, so no further steps are necessary to get it running after doing `gem install gollum`.
 
-## **DEPRECATED** [Grit](https://github.com/gollum/grit_adapter)
+## **DEPRECATED**: [Grit](https://github.com/gollum/grit_adapter)
 
 For a long time, gollum relied on [grit](https://github.com/mojombo/grit) for manipulating git repositories. Unfortunately, the grit project was abandoned, which made us decide to switch to a grit fork maintained by the gitlab team (https://gitlab.com/gitlab-org/gitlab-grit/tree/master). Still, gollum's use of grit has several disadvantages:
 
