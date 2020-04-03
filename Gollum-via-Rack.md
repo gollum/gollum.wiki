@@ -41,30 +41,6 @@ wiki_options[:h1_title] = true # Equivalent to --h1-title
 
 ## The `--base-path` option
 
-The `--base-path` option has no equivalent in the options hash. This is because base path is implemented as a piece of middleware, which you will have to add to your `config.ru` manually. Here is the code for this middleware from `bin/gollum`:
-
-```ruby
-require 'rack'
-
-class MapGollum
-    def initialize base_path
-        @mg = Rack::Builder.new do
-            map '/' do
-                run Proc.new { [302, { 'Location' => "/#{base_path}" }, []] }
-            end
-            map "/#{base_path}" do
-                run Precious::App
-            end
-        end
-    end
-
-    def call(env)
-        @mg.call(env)
-    end
-end
-
-# Rack::Handler does not work with Ctrl + C. Use Rack::Server instead.
-Rack::Server.new(:app => MapGollum.new('wiki'), :Port => options['port'], :Host => options['bind']).start
-```
+The `--base-path` option has no equivalent in the options hash. This is because base path is implemented as a piece of middleware. If you want to use `base_path` with your `config.ru` setup, use the `Precious::MapGollum` class instead of `Precious::App` as your `app`.
 
 **Please note:** when using this setup, the `run Precious::App` line from the example `config.ru` at the top of this page becomes superfluous.
