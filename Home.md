@@ -18,6 +18,7 @@ Welcome to the Gollum wiki! See the documentation below, or view [screenshots](S
 1. [Redirects](#redirects)
 1. [Authentication](#authentication)
 1. [Miscellaneous Features](#miscellaneous-features)
+1. [Migrating From Other Wikis](#migrating-from-other-wikis)
 
 # HOTKEYS
 
@@ -423,3 +424,7 @@ There are some third party guides to add secure authentication to Gollum via Omn
 * [[Right To Left Language Support|5.0 Release Notes#support-for-right-to-left-direction-text]] (RTL)
 * [[Edit Sections|5.0-release-notes#editable-sections]] | [[Screenshot|Screenshots#viewing-and-editing-pages-globaltoc-macro]]
 * [[RSS Feed|5.0-release-notes#rss-feed]]
+
+# Migrating From Other Wikis
+
+The [caramelize](https://github.com/Dahie/caramelize) project provides functionality allowing you to migrate from other wiki systems to Gollum. It has out of the box support for WikkaWiki and Redmine Wiki, but also offers an API for defining other input wiki systems.
