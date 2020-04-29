@@ -381,7 +381,21 @@ To enable mathematical expressions in Gollum, start it with the `--mathjax` opti
     \\\[2^2\\\]
     ```
 
-By default, Gollum uses the `TeX-AMS-MML_HTMLorMML` config with the `autoload-all` extension. You can also set your own mathjax configuration with the `--mathjax-config` option.
+By default, Gollum uses the `TeX-AMS-MML_HTMLorMML` config with the `autoload-all` extension. You can also set your own mathjax configuration by comitting a file named `mathjax.config.js` to the root of the repository and it will automagically be used.  
+
+Here is an example `mathjax.config.js` that will use one `\` instead of three `\\\` to begin a mathjax formula:
+
+```javascript
+window.MathJax = {
+  tex2jax: {
+    inlineMath: [['$', '$'], ['\(', '\)']],
+    displayMath: [['$$', '$$'], ['\[', '\]']],
+    processEscapes: true
+  },
+  TeX: {extensions: ['autoload-all.js']}
+};
+```
+
 
 **Notes:**
 * When using the `Org-mode` markup, you will have to wrap display math blocks in `#+BEGIN_HTML ... #+END_HTML` blocks.
