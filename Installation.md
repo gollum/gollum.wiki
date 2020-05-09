@@ -1,5 +1,9 @@
 ## Ubuntu
 
+### Ubuntu 18.04 LTS / 20.04 LTS
+
+An [Ansible Playbook](https://docs.ansible.com/ansible/latest/index.html) for provisioning a Gollum instance on an Ubuntu 18.04 or 20.04 is available at [Gollum Easy Install](https://github.com/jonmbake/gollum-easy-install).
+
 ### Ubuntu 16.04 LTS
 
 Install `gollum` system-wide:
