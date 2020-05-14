@@ -3,19 +3,74 @@ Gollum supports several markup formats. When creating a new page, you can choose
 All of the above can be displayed by invoking `puts Gollum::Markup.formats.inspect` in the context of Gollum:
 
 ```ruby
-{
-    # primary-extension => { markup-name, markup-file-extension-regex }
-
-    :markdown => { :name => "Markdown", :regexp => /md|mkdn?|mdown|markdown/ },
-    :textile => { :name => "Textile", :regexp => /textile/ },
-    :rdoc => { :name => "RDoc", :regexp => /rdoc/ },
-    :org => { :name => "Org-mode", :regexp => /org/ },
-    :creole => { :name => "Creole", :regexp => /creole/ },
-    :rest => { :name => "reStructuredText", :regexp => /re?st(\.txt)?/ },
-    :asciidoc => { :name => "AsciiDoc", :regexp => /asciidoc/ },
-    :mediawiki => { :name => "MediaWiki", :regexp => /(media)?wiki/ },
-    :pod => { :name => "Pod", :regexp => /pod/ },
-    :txt => { :name => "Plain Text", :regexp => /txt/ }
+{:markdown=>
+  {:name=>"Markdown",
+   :extensions=>["md", "mkd", "mkdn", "mdown", "markdown"],
+   :reverse_links=>false,
+   :skip_filters=>nil,
+   :enabled=>true},
+ :rdoc=>
+  {:name=>"RDoc",
+   :extensions=>["rdoc"],
+   :reverse_links=>false,
+   :skip_filters=>nil,
+   :enabled=>true},
+ :txt=>
+  {:name=>"Plain Text",
+   :extensions=>["txt"],
+   :reverse_links=>false,
+   :skip_filters=>
+    #<Proc:0x00007ff180940678@.../markups.rb:73>,
+   :enabled=>true},
+ :textile=>
+  {:name=>"Textile",
+   :extensions=>["textile"],
+   :reverse_links=>false,
+   :skip_filters=>nil,
+   :enabled=>true},
+ :org=>
+  {:name=>"Org-mode",
+   :extensions=>["org"],
+   :reverse_links=>false,
+   :skip_filters=>nil,
+   :enabled=>false},
+ :creole=>
+  {:name=>"Creole",
+   :extensions=>["creole"],
+   :reverse_links=>true,
+   :skip_filters=>nil,
+   :enabled=>false},
+ :rst=>
+  {:name=>"reStructuredText",
+   :extensions=>["rest", "rst"],
+   :reverse_links=>false,
+   :skip_filters=>nil,
+   :enabled=>true},
+ :asciidoc=>
+  {:name=>"AsciiDoc",
+   :extensions=>["asciidoc"],
+   :reverse_links=>false,
+   :skip_filters=>[:Tags],
+   :enabled=>false},
+ :mediawiki=>
+  {:name=>"MediaWiki",
+   :extensions=>["mediawiki", "wiki"],
+   :reverse_links=>true,
+   :skip_filters=>nil,
+   :enabled=>false},
+ :pod=>
+  {:name=>"Pod",
+   :extensions=>["pod"],
+   :reverse_links=>false,
+   :skip_filters=>nil,
+   :enabled=>true},
+ :bib=>
+  {:name=>"BibTeX",
+   :extensions=>["bib"],
+   :reverse_links=>false,
+   :skip_filters=>
+    #<Proc:0x00007ff18095a618@../markups.rb:96>,
+   :enabled=>true}
 }
 ```
 
