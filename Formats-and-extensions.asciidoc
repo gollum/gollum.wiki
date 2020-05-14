@@ -76,9 +76,9 @@ All of the above can be displayed by invoking `puts Gollum::Markup.formats.inspe
 
 Only pages with one of the above extensions are rendered by Gollum.
 
-### Customizing extensions
+### Customization
 
-You can easily override (parts of) the above configuration. Start Gollum with the `--config` option and put the following into your `config.rb` file: In case you're starting Gollum via Rack, insead put the code into `config.ru`.
+You can easily override (parts of) the above configuration. Start Gollum with the `--config` option and put the below into your `config.rb` file. Or in case you're starting Gollum via Rack, insead put the code into `config.ru`.
 
 This example changes the definition for the `:asciidoc` format by adding the `.asc` extension and setting that to the primary extension:
 
