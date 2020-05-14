@@ -88,7 +88,7 @@ asciidoc = Gollum::Markup.formats[:asciidoc]
 # Remove the old format definition
 Gollum::Markup.formats.delete(:asciidoc)
 # Modify the format definition
-asciidoc[:extensions] = ['asc', 'asciidoc']
-# Re-register the format. :asc will be the primary extension
-Gollum::Markup.register(:asc, asciidoc[:name], asciidoc)
+asciidoc[:extensions] = ['asc', 'asciidoc'] # The first extension will be used as the default extension for this format (when creating a new page)
+# Re-register the format
+Gollum::Markup.register(:asciidoc, asciidoc[:name], asciidoc)
 ```
