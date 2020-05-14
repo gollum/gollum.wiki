@@ -76,52 +76,17 @@ All of the above can be displayed by invoking `puts Gollum::Markup.formats.inspe
 
 Only pages with one of the above extensions are rendered by Gollum.
 
-The following chapters will show how to customize this configuration. All of the provided examples can easily be combined. In case you're starting Gollum via Rack, simply ignore the `--config` and `config.rb` remarks and put the code into `config.ru`.
+### Customizing extensions
 
-### Setting primary extension for a markup (e.g. AsciiDoc)
-
-Start Gollum with the `--config` option and put the following into your `config.rb` file:
+You can easily override (parts of) the above configuration. Start Gollum with the `--config` option and put the following into your `config.rb` file: In case you're starting Gollum via Rack, insead put the code into `config.ru`.
 
 ```ruby
-# always include this:
-Gollum::Page.send :remove_const, :FORMAT_NAMES if defined? Gollum::Page::FORMAT_NAMES
-
-# remove the original AsciiDoc binding:
+# Copy the old format definition
+asciidoc = Gollum::Markup.formats[:asciidoc]
+# Remove the old format definition
 Gollum::Markup.formats.delete(:asciidoc)
-
-# and define your own (".asc" is the new primary extension):
-Gollum::Markup.formats[:asc] = {
-    :name => "AsciiDoc",
-    :regexp => /asciidoc/
-}
-```
-
-### Customizing extensions bound to a markup (e.g. AsciiDoc)
-
-Start Gollum with the `--config` option and put the following into your `config.rb` file:
-
-```ruby
-# always include this:
-Gollum::Page.send :remove_const, :FORMAT_NAMES if defined? Gollum::Page::FORMAT_NAMES
-
-# bind your own extension regex (the new set of extensions will also include `.asc` and `.adoc`):
-Gollum::Markup.formats[:asciidoc][:regexp] = /(?:asciidoc|asc|adoc)/
-```
-
-### Limiting supported formats (e.g. only to AsciiDoc)
-
-Start Gollum with the `--config` option and put the following into your `config.rb` file:
-
-```ruby
-# always include this:
-Gollum::Page.send :remove_const, :FORMAT_NAMES if defined? Gollum::Page::FORMAT_NAMES
-
-# first remove all markups:
-Gollum::Markup.formats.clear
-
-# and then define the sole markup to be supported:
-Gollum::Markup.formats[:asciidoc] = {
-    :name => "AsciiDoc",
-    :regexp => /asciidoc/
-}
+# Modify the format definition
+asciidoc[:extensions] = ['asc', 'asciidoc']
+# Re-register the format. :asc will be the primary extension
+Gollum::Markup.register(:asc, asciidoc[:name], asciidoc)
 ```
