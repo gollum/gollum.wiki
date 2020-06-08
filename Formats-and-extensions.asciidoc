@@ -76,7 +76,7 @@ All of the above can be displayed by invoking `puts Gollum::Markup.formats.inspe
 
 Only pages with one of the above extensions are rendered by Gollum.
 
-### Customization
+## Customization
 
 You can easily override (parts of) the above configuration. Start Gollum with the `--config` option and put the below into your `config.rb` file. Or in case you're starting Gollum via Rack, insead put the code into `config.ru`.
 
@@ -85,6 +85,23 @@ This example changes the definition for the `:asciidoc` format by adding the `.a
 ```ruby
 # Copy the old format definition
 asciidoc = Gollum::Markup.formats[:asciidoc]
+# Remove the old format definition
+Gollum::Markup.formats.delete(:asciidoc)
+# Modify the format definition
+asciidoc[:extensions] = ['asc', 'asciidoc'] # The first extension will be used as the default extension for this format (when creating a new page)
+# Re-register the format
+Gollum::Markup.register(:asciidoc, asciidoc[:name], asciidoc)
+```
+
+### Example enabling Gollum tag filters for Asciidoc
+
+The Tag filter is turned off by default on Asciidoc pages, because it conflicts with Asciidoc's bookmark syntax. You can override this and turn on Gollum Tags on Asciidoc pages as follows:
+
+```ruby
+# Copy the old format definition
+asciidoc = Gollum::Markup.formats[:asciidoc]
+# Make changes to the definition
+asciidoc.delete(:skip_filters)
 # Remove the old format definition
 Gollum::Markup.formats.delete(:asciidoc)
 # Modify the format definition
