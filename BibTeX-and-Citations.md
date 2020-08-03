@@ -1,5 +1,13 @@
 **Note: the behavior described on this page is only available on gollum v5.0 and higher**
 
+Summarized installation instructions (see below for details):
+
+```bash
+# Install Pandoc and pandoc-citeproc. For example on OS X:
+brew install pandoc pandoc-citeproc
+gem install bibtex-ruby citeproc-ruby csl pandoc-ruby
+```
+
 # Displaying BibTeX bibliography files
 
 Gollum will recognise `.bib` as a valid extension for Pages in the wiki if you install the necessary rendering gems on your machine (i.e. `gem install ...`):
