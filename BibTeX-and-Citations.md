@@ -8,6 +8,8 @@ Gollum will recognise `.bib` as a valid extension for Pages in the wiki if you i
 * citeproc-ruby (for rendering the resulting citation info)
 * csl (for different citation styles)
 
+Oneliner: `gem install bibtex-ruby citeproc-ruby csl`
+
 Opening the relevant `.bib` in your browser will result in a rendered bibliography. You can also use the `.bib` file in combination with [citations](#support-for-citations-and-footnotes-through-pandoc)
 
 ## Styles
