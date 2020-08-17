@@ -4,7 +4,7 @@ For the CAS server you can use [Jasig CAS server](https://wiki.jasig.org/display
 ## Servers 
 
 For production I recommand jasig CAS server, but for test RubyCas-server is nice.
-you must use 'extra_attributes' to have the right user/email for the commits. it's not mandatory, but if you don't do this, every commit will be create by the gollum username/email.
+you must use 'extra_attributes' to have the right user/email for the commits. it's not mandatory, but if you don't do this, every commit will be created by the gollum username/email.
 
 
 ## Create a Working minimal TEST rubycas server
