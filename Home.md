@@ -408,7 +408,7 @@ Gollum comes with support for BibTeX bibliographies, as well as citations and fo
 
 # CriticMarkup Annotations
 
-Gollum now supports [CriticMarkup](http://criticmarkup.com/) annotations to suggest deletions or additions and add comments. The editor features new minibuttons for CriticMarkup-related actions.
+Gollum now supports [CriticMarkup](http://criticmarkup.com/) annotations to suggest deletions or additions and add comments. Start gollum with the option `--critic-markup` to enable it. The editor features new minibuttons for CriticMarkup-related actions.
 
 ![Screen Shot 2020-03-23 at 17 53 01](https://user-images.githubusercontent.com/571173/77343164-8f1ba480-6d31-11ea-891f-b548345f387d.png)
 
