@@ -68,6 +68,14 @@ sudo yum install ruby ruby-devel libicu libicu-devel zlib zlib-devel git
 sudo gem install gollum
 ```
 
+## CentOS 8
+Install `gollum` system-wide.
+```
+sudo yum group install "Development Tools"
+sudo yum install ruby ruby-devel libicu libicu-devel zlib zlib-devel git cmake openssl-devel
+sudo gem install gollum
+```
+
 ## Alpine
 
 ```
