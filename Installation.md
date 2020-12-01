@@ -9,9 +9,11 @@ An [Ansible Playbook](https://docs.ansible.com/ansible/latest/index.html) for pr
 Install `gollum` system-wide:
 
 ```
-sudo apt-get install ruby ruby-dev make zlib1g-dev libicu-dev build-essential git cmake
+sudo apt-get install ruby ruby-dev make zlib1g-dev libicu-dev build-essential git cmake libssl-dev
 sudo gem install gollum
 ```
+
+Gollum requires ruby 2.4 or higher. Installation instructions for ruby 2.4 on Ubuntu 16.04 can be found [here](https://cloudwafer.com/blog/installing-ruby-on-ubuntu-16-18/).
 
 That will cover the most basic installation on a local machine. If you are planning to install Gollum on a server, you can follow the third party [Gollum installation guide](https://projects.davidplanella.org/open-source/gollum-wiki-installation).
 
