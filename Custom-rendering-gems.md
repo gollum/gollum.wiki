@@ -46,3 +46,11 @@ As explained above, `kramdown` is the rendering gem that gollum uses out-of-the-
         Kramdown::Document.new(content, :input => "GFM", :auto_ids => false, :math_engine => nil, :smart_quotes => ["'", "'", '"', '"'].map{|char| char.codepoints.first}).to_html
     } # This shows the defaults options for kramdown (on gollum 5.x), change the options hash to get the desired results.
 ```
+
+## Changing the commonmarker rendering options
+
+```ruby
+        GitHub::Markup::Markdown::MARKDOWN_GEMS['commonmarker'] => proc { |content, options: {}|
+          CommonMarker.render_html(content, [:FOOTNOTES]) # Your options here. See https://github.com/gjtorikian/commonmarker#parse-options
+        }
+```
