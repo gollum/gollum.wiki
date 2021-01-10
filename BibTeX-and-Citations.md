@@ -3,8 +3,8 @@
 Summarized installation instructions (see below for details):
 
 ```bash
-# Install Pandoc and pandoc-citeproc. For example on OS X:
-brew install pandoc pandoc-citeproc
+# Install Pandoc. For example on OS X:
+brew install pandoc
 # Install necessary gems:
 gem install bibtex-ruby citeproc-ruby csl pandoc-ruby
 ```
