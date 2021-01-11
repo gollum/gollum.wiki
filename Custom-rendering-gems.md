@@ -50,7 +50,7 @@ As explained above, `kramdown` is the rendering gem that gollum uses out-of-the-
 ## Changing the commonmarker rendering options
 
 ```ruby
-        GitHub::Markup::Markdown::MARKDOWN_GEMS['commonmarker'] => proc { |content, options: {}|
-          CommonMarker.render_html(content, [:FOOTNOTES]) # Your options here. See https://github.com/gjtorikian/commonmarker#parse-options
+        GitHub::Markup::Markdown::MARKDOWN_GEMS['commonmarker'] = proc { |content, options: {}|
+          CommonMarker.render_html(content, [:HARDBREAKS]) # Your options here. See https://github.com/gjtorikian/commonmarker#parse-options
         }
 ```
