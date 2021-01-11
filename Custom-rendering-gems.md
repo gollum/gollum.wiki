@@ -64,3 +64,11 @@ GitHub::Markup::Markdown::MARKDOWN_GEMS['commonmarker'] = proc { |content, optio
   CommonMarker.render_html(content, [:HARDBREAKS]) # Your rendering options here
 }
 ```
+
+To customise parsing and rendering options at the same time pass parsing options to `render_doc` and rendering options to `to_html`:
+
+```ruby
+GitHub::Markup::Markdown::MARKDOWN_GEMS['commonmarker'] = proc { |content, options: {}|
+  CommonMarker.render_doc(content, [:FOOTNOTES]).to_html([:HARDBREAKS]) # Your options here
+}
+```
