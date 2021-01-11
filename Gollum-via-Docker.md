@@ -37,8 +37,8 @@ git init
 * Ensure one is (still) in the Docker Quickstart Terminal window/Open a new command prompt
 * Create a new file in the workspace folder with the exact name of `Dockerfile` and paste the following contents inside:
 ```
-FROM ruby
-RUN apt-get -y update && apt-get -y install libicu-dev cmake && rm -rf /var/lib/apt/lists/*
+FROM ruby:2.7
+RUN apt-get -y update && apt-get -y install libicu-dev cmake git && rm -rf /var/lib/apt/lists/*
 RUN gem install github-linguist
 RUN gem install gollum
 RUN gem install org-ruby  # optional
@@ -49,8 +49,8 @@ EXPOSE 80
 
 This file will instruct Docker to:
 
-1. baseline its image from the [official Ruby repo on Docker Hub](https://hub.docker.com/_/ruby/)
-2. install developer tools, gollum and its dependencies (e.g. for the GUI). Note: You can install any of the [rendering gems](https://github.com/gollum/gollum/#markups) supported by gollum.
+1. baseline its image from the [official Ruby repo on Docker Hub](https://hub.docker.com/_/ruby/). Ruby 3.0 does not currently work so we pin it to 2.7
+2. install developer tools, git (necessary for pushing and pulling when using commit hooks), gollum and its dependencies (e.g. for the GUI). Note: You can install any of the [rendering gems](https://github.com/gollum/gollum/#markups) supported by gollum.
 3. change the working directory of the Docker container to and provide an external symlink (for the actual OS to connect to) for a folder inside the container called `/wiki` 
 4. start the gollum engine automatically on port 80
 5. expose the container's port so we can connect to it on our machine
