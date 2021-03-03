@@ -89,7 +89,14 @@ Note: the symlink and port forwarding can also be setup using the Kitematic GUI 
 ## Accessing the Gollum GUI
 * Access the GUI using the web browser [http://127.0.0.1:4567](http://127.0.0.1:4567) or the IP:4567 of the VirtualBox host.
 
-## 3rd Party Docker Images at Docker Hub
+## Official Docker image at Docker Hub
+
+An official image is being built at [gollumorg/gollum](https://hub.docker.com/r/gollumorg/gollum).
+It is linked to the following official repo: https://github.com/gollum/docker
+
+Please follow this issue to track progress: https://github.com/gollum/gollum/issues/1560
+
+## 3rd Party Docker images at Docker Hub
 
 There are a couple of [ready-to-use Gollum Docker Images to be found at Docker Hub](https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=gollum&starCount=0). A quick overview
 
