@@ -94,6 +94,11 @@ Note: the symlink and port forwarding can also be setup using the Kitematic GUI 
 An official image is being built at [gollumorg/gollum](https://hub.docker.com/r/gollumorg/gollum).
 It is linked to the following official repo: https://github.com/gollum/docker
 
+You can run it with:
+```bash
+docker run -v $(pwd):/wiki -p 4567:4567 gollumorg/gollum
+```
+
 Please follow this issue to track progress: https://github.com/gollum/gollum/issues/1560
 
 ## 3rd Party Docker images at Docker Hub
