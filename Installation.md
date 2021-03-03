@@ -199,3 +199,6 @@ Install gollum:
 ```
 sudo gem install gollum
 ```
+
+### Using Docker
+See [Gollum-via-Docker](https://github.com/gollum/gollum/wiki/Gollum-via-Docker).
