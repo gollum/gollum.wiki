@@ -21,7 +21,7 @@ services:
       - "80:4567/tcp"
     volumes:
       - ${PWD}/config.rb:/etc/gollum/config.rb
-      - ${PWD}/wikidata:/root/wikidata
+      - ${PWD}/wikidata:/wiki
     command:
       - "--config=/etc/gollum/config.rb"
 ```
