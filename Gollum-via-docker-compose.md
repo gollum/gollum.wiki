@@ -15,16 +15,14 @@ version: "3.7"
 
 services:
   gollum:
-    image: suttang/gollum
-    container_name: gollum
+    image: gollumorg/gollum
     restart: always
     ports:
-      - 80:8080
+      - "80:4567/tcp"
     volumes:
       - ${PWD}/config.rb:/etc/gollum/config.rb
       - ${PWD}/wikidata:/root/wikidata
     command:
-      - "--port=8080"
       - "--config=/etc/gollum/config.rb"
 ```
 
