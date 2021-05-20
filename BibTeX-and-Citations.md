@@ -65,3 +65,8 @@ bibliography: 'some.bib'
 * `nocite`: BibTeX values added to this key will also be rendered in the bibliography, even if they are not cited in the page.
 
 See [here](https://pandoc.org/demo/example19/Extension-citations.html) for more information on the `link-citations` and `nocite` options.
+
+# Placing citations in an entry
+
+[The syntax of the citeproc-ruby gem used by Gollum is based on pandoc's citation library.](https://pandoc.org/demo/example19/Extension-citations.html) Assuming that a valid bib file is provided in the YAML Metadata, you can insert an in-text citation by writing the identified, preceded by an `@a`. For instance, `@Einstein1905` will print as "Einstein (1905)". To wrap the citation in round brackets, surround it in square brackets: `[@Einstein1905]` will print as "(Einstein 1905)". Page numbers and other information that are placed in the square brackets will be printed inside the round brackets, too: `[cf. @Einstein1905, 901]` will print as "(cf. Einstein 1905, 901)". Note that there are some limitations on what characters can be used where. Notable, `[cf. @Einstein1905, p. 901]` will print as "(cf. Einstein 1905, 244)"--the `p.` is omitted.
+
