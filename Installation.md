@@ -174,7 +174,7 @@ You could try this:
 sudo gem install gollum --user-install
 ```
 
-`--user-install` means that the gems (gollum and its dependencies) will be installed user your user home direcory, for example: `~/.gem/ruby/2.0.0/`. 
+`--user-install` means that the gems (gollum and its dependencies) will be installed user your user home directory, for example: `~/.gem/ruby/2.0.0/`. 
 
 So in order to run `gollum` from that directory, do this:
 
