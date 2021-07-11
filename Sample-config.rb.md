@@ -17,17 +17,21 @@
     # Enable file uploads. If set to 'dir', Gollum will store all uploads in the
     # /uploads/ directory in repository root. If set to 'page', Gollum will
     # store each upload at the currently edited page.
-    #
-    # Equivalent to --allow-uploads
+    # Default: false
 
-    #allow_uploads: [MODE],
+    # Equivalent to --allow-uploads dir
+    #allow_uploads: true,
+
+    # Equivalent to --allow-uploads page
+    #allow_uploads: true,
+    #per_page_uploads: true,
 
     #-----------------------------------------------------------------------------
     # Set the path to look for static assets.
     #
     # Equivalent to --assets [PATH]
 
-    # ???
+    #static_assets_path: [PATH]
 
     #-----------------------------------------------------------------------------
     # Tell Gollum that the git repository should be treated as bare.
@@ -52,7 +56,7 @@
     #
     # Equivalent to --critic-markup
 
-    # ???
+    #critic_markup: true
 
     #-----------------------------------------------------------------------------
     # Tell Gollum to inject custom CSS into each page. Uses custom.css from wiki
@@ -68,7 +72,7 @@
     #
     # Equivalent to --emoji
 
-    # ???
+    #emoji: true,
 
     #-----------------------------------------------------------------------------
     # Tell Gollum to use the first <h1> as page title.
@@ -115,14 +119,6 @@
     #global_tag_lookup: true,
 
     #-----------------------------------------------------------------------------
-    # Specify path to a custom MathJax configuration. If not specified, uses the
-    # mathjax.config.js file from repository root.
-    #
-    # Equivalent to --mathjax-config [FILE]
-
-    #mathjax_config: [FILE],
-
-    #-----------------------------------------------------------------------------
     # Enables MathJax (renders mathematical equations). By default, uses the
     # TeX-AMS-MML_HTMLorMML config with the autoload-all extension.5
     #
@@ -131,14 +127,23 @@
     #mathjax: true,
 
     #-----------------------------------------------------------------------------
+    # Specify path to a custom MathJax configuration.
+    # Default: mathjax.config.js file from repository root.
+    #
+    # Equivalent to --mathjax-config [FILE]
+
+    #mathjax_config: [FILE],
+
+    #-----------------------------------------------------------------------------
     # Do not render metadata tables in pages.
     #
     # Equivalent to --no-display-metadata
 
-    #display_metadata: true,
+    #display_metadata: false,
 
     #-----------------------------------------------------------------------------
     # Disable the feature of editing pages.
+    # Default: true
     #
     # Equivalent to --no-edit
 
@@ -156,10 +161,12 @@
     #-----------------------------------------------------------------------------
     # Follow pages across renames in the History view.
     # Default: true.
-    #
-    # Equivalent to --follow-renames, --no-follow-renames
 
-    # ??? redirects_enabled?
+    # Equivalent to --follow-renames
+    #follow_renames: true,
+
+    # Equivalent to --no-follow-renames
+    #follow_renames: false,
 
     #-----------------------------------------------------------------------------
     # Specify the port to bind Gollum with.
@@ -181,10 +188,12 @@
     # Use static assets.
     # Defaults to false in development/test, true in
     # production/staging.
-    #
-    # Equivalent to --static, --no-static
 
-    # ???
+    # Equivalent to --static
+    #static: true,
+
+    # Equivalent to --no-static
+    #static: false,
 
     #-----------------------------------------------------------------------------
     # Specify custom mustache template directory.
@@ -198,7 +207,7 @@
     #
     # Equivalent to --template-page
 
-    # ???
+    #template_page: true,
 
     #-----------------------------------------------------------------------------
     # Tell Gollum to use specific user icons for history view. Can be set to
