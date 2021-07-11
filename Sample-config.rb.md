@@ -43,7 +43,9 @@
     #
     # Equivalent to --base-path [PATH]
 
+    # ??? Which of these is correct?
     #gollum_path: [PATH],
+    #base_path: [PATH],
 
     #-----------------------------------------------------------------------------
     # Enable support for annotations using CriticMarkup.
