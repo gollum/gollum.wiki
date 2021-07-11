@@ -43,12 +43,10 @@
     #-----------------------------------------------------------------------------
     # Specify the leading portion of all Gollum URLs (path info). Setting this to
     # /wiki will make the wiki accessible under http://localhost:4567/wiki/.
-    # Default: /.
+    # Default: /
     #
     # Equivalent to --base-path [PATH]
 
-    # ??? Which of these is correct?
-    #gollum_path: [PATH],
     #base_path: [PATH],
 
     #-----------------------------------------------------------------------------
