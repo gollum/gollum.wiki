@@ -9,7 +9,7 @@ As an example (5.x only), consider changing the widths of the page body and side
   max-width: 90%;
 }
 
-#sidebar-content {
+#wiki-sidebar {
   width: 17%;
 }
 
