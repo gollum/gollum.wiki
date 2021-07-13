@@ -75,7 +75,7 @@ For security and compatibility reasons, Gollum pages may not contain custom CSS,
 
 # TAGS
 
-**Note: Gollum's tag syntax `[[tag]]` conflicts with asciidoc's bookmark syntax. On Asciidoc papges, gollum's support for tags is thus turned off by default. See [here]() for more info on how to turn it on.**
+**Note: Gollum's tag syntax `[[tag]]` conflicts with asciidoc's bookmark syntax. On Asciidoc pages, gollum's support for tags is thus turned off by default. See [here]() for more info on how to turn it on.**
 
 ## Link tag
 
