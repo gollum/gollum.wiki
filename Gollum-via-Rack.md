@@ -41,6 +41,16 @@ wiki_options[:h1_title] = true # Equivalent to --h1-title
 
 ## The `--base-path` option
 
-The `--base-path` option has no equivalent in the options hash. This is because base path is implemented as a piece of middleware. If you want to use `base_path` with your `config.ru` setup, use the `Precious::MapGollum` class instead of `Precious::App` as your `app`.
+The `--base-path` option has no equivalent in the options hash. This is because base path is implemented as a piece of middleware. If you want to use `base_path` with your `config.ru` setup, use the `Precious::MapGollum` class instead of `Precious::App` as your `app`:
 
-**Please note:** when using this setup, the `run Precious::App` line from the example `config.ru` at the top of this page becomes superfluous.
+```ruby
+# config.ru
+require 'rubygems'
+require 'gollum/app'
+
+sub_dir = 'my-www-sub-folder'
+
+Precious::App.set :wiki_options, { base_path: sub_dir } # this does nothing but helps remembering this setting
+
+run Precious::MapGollum.new(sub_dir)
+```
