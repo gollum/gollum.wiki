@@ -36,14 +36,14 @@ git init
 * If you are not in the `~/my-gollum-wiki` location, then go there first
 
 ```
-docker run --rm --name gollum -d -v $(pwd):/wiki -p 4567:80 gollumwiki/gollum:latest
+docker run --rm --name gollum -d -v $(pwd):/wiki -p 4567:4567 gollumwiki/gollum:latest
 ```
 The docker image will be pulled down if necessary, then will go into the background.
 
 *Note* When running on Windows, the host path may need to be prepended with an extra slash as shown below:
 Special thanks to (https://github.com/dduportal-dockerfiles/docker-compose/issues/1) for highlighting this issue.
 
-This will bind our current folder as a symlink to the container's `/wiki` folder and forward port `80` of the container to port `4567` (Gollum's default). Note: if Docker is running _inside_ VirtualBox (e.g. on Windows or Mac) then this is the IP of VirtualBox as noted above, not localhost of the OS. See the following discussion on setting up automatic VirtualBox forwarding to localhost: [https://forums.docker.com/t/using-localhost-for-to-access-running-container/3148/3](https://forums.docker.com/t/using-localhost-for-to-access-running-container/3148/3)
+This will bind our current folder as a symlink to the container's `/wiki` folder. Note: if Docker is running _inside_ VirtualBox (e.g. on Windows or Mac) then this is the IP of VirtualBox as noted above, not localhost of the OS. See the following discussion on setting up automatic VirtualBox forwarding to localhost: [https://forums.docker.com/t/using-localhost-for-to-access-running-container/3148/3](https://forums.docker.com/t/using-localhost-for-to-access-running-container/3148/3)
 
 ## Accessing the Gollum GUI
 * Access the GUI using the web browser [http://127.0.0.1:4567](http://127.0.0.1:4567) or the IP:4567 of the VirtualBox host.
