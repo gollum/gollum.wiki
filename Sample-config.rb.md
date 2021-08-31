@@ -54,7 +54,7 @@
     #
     # Equivalent to --critic-markup
 
-    #critic_markup: true
+    #critic_markup: true,
 
     #-----------------------------------------------------------------------------
     # Tell Gollum to inject custom CSS into each page. Uses custom.css from wiki
