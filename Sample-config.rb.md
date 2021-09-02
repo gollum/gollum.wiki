@@ -1,4 +1,14 @@
 ```ruby
+  # Launch Gollum using a specific git adapter. See https://github.com/gollum/gollum/wiki/Git-adapters
+  # Default: rugged
+  #
+  # Equivalent to --adapter [ADAPTER]
+
+  module Gollum
+    # to require 'my_adapter':
+    Gollum::GIT_ADAPTER = "my"
+  end
+
   wiki_options = {
 
     ##############################################################################
@@ -6,12 +16,6 @@
     # There is no --config equivalent.
 
     #-----------------------------------------------------------------------------
-    # Launch Gollum using a specific git adapter.
-    # Default: rugged
-    #
-    # Equivalent to --adapter [ADAPTER]
-
-    # ???
 
     #-----------------------------------------------------------------------------
     # Enable file uploads. If set to 'dir', Gollum will store all uploads in the
