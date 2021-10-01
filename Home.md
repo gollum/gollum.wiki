@@ -445,6 +445,3 @@ There are some third party guides to add secure authentication to Gollum via Omn
 # Migrating From Other Wikis
 
 The [caramelize](https://github.com/Dahie/caramelize) project provides functionality allowing you to migrate from other wiki systems to Gollum. It has out of the box support for WikkaWiki and Redmine Wiki, but also offers an API for defining other input wiki systems.
-
-
-# Testing for editing
