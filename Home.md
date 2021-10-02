@@ -1,5 +1,5 @@
 
-Welcome to the Gollum wiki! See the documentation below, or view [screenshots](Screenshots) of some of Gollum's features.
+Welcome to the ollum wiki! See the documentation below, or view [screenshots](Screenshots) of some of Gollum's features.
 
 **NB: Gollum and GitHub wikis have diverged. If you are reading this on GitHub, there are thus some very significant differences between the platform you're currently using and Gollum. If you want to test Gollum, give it a quick try by [installing](https://github.com/gollum/gollum#installation) it, or view some of the [screenshots](Screenshots). Plans to create a live demo are being tracked [here](https://github.com/gollum/gollum/issues/1599) -- all help is much appreciated!**
 
