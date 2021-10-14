@@ -45,4 +45,16 @@ By default, the sidebar is positioned to the right of the page. To move the side
 
 # Customizing views
 
-Though most custom styling can be achieved using `custom.css`, sometimes you may want full control over the elements in the pages. For this, you can copy all the mustache templates from gollum to a location of your choosing, modify the templates, and use the `--template-dir [PATH]` directive to point gollum to your custom views.
+Though most custom styling can be achieved using `custom.css`, sometimes you may want full control over the elements in the pages. For this, you can copy individual mustache templates from gollum to a location of your choosing, modify the templates, and use the `--template-dir [PATH]` directive to point gollum to your custom views.
+
+As of 5.3 (unreleased at the time of this writing), Gollum supports partial template overrides. It will look in the `--template-dir` for any Mustache layout or partial _first_ before falling back to its own internal directory.
+
+To override only the `navbar` for example:
+
+* Create a local `templates/` directory, next to your `config.rb` or `config.ru`.
+* Copy the `navbar.mustache` file from your gollum gem location into that folder.
+  * (You can locate where the gollum gem is installed using `gem which gollum`.)
+* Add `--template-dir templates` to your gollum command line, or add `template_dir: 'templates'` to `wiki_options` in your `config.rb`.
+* Restart gollum.
+
+With this configuration in place, you can now edit the new local copy of `templates/navbar.mustache` to include your desired changes. Any partials that your overridden `.mustache` file references can exist either alongside your customized template, or you can re-use existing partials from Gollum.
