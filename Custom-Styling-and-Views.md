@@ -5,7 +5,7 @@ You can add custom styling to gollum by adding CSS to a `custom.css` file in gol
 As an example (5.x only), consider changing the widths of the page body and sidebar and changing the bullet style to squares.
 
 ```css
-.container-lg {
+.main-content {
   max-width: 90%;
 }
 
