@@ -182,6 +182,18 @@ So in order to run `gollum` from that directory, do this:
 ~/.gem/ruby/2.0.0/bin/gollum
 ```
 
+If you get this error:
+
+```
+ERROR: CMake is required to build Rugged.
+```
+
+Install CMake:
+
+```
+brew install cmake
+```
+
 ### Using Ruby Version Manager (RVM)
 
 Use RVM to install the current version of ruby and use this version as the default `ruby` command:
