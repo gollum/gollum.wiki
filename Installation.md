@@ -87,7 +87,7 @@ gem install gollum
 
 ## Windows
 
-First, install [JRuby](http://jruby.org/download) and then:
+First, install [JRuby](https://www.jruby.org/download) and then:
 
 ```powershell
 ~$ gem install gollum
