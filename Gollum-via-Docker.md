@@ -1,5 +1,6 @@
-A Gollum wiki can be run inside a Docker container on Windows, Mac, or Linux. The following guide assumes a minimal working knowledge of Docker.
-Note that there are also some ready-to-use 3rd Party Docker images at docker Hub. See [below](#3rd-party-docker-images-at-docker-hub)
+A Gollum wiki can be run inside a Docker container on Windows, Mac, or Linux. The official Docker image on Dockerhub for Gollum is [gollumwiki/gollum](https://hub.docker.com/r/gollumwiki/gollum/tags). You can pull it simply via: `docker pull gollumwiki/gollum:latest`. This will download the latest image, based the  `master` branch on GitHub. (Note: although we try to keep `master` stable, it may in rare cases briefly fail to run properly.)
+
+The following guide is aimed at those who want to create their own image, and assumes a minimal working knowledge of Docker. Note that there are also some ready-to-use 3rd Party Docker images at docker Hub. See [below](#3rd-party-docker-images-at-docker-hub).
 
 ## Prerequisite: Docker
 If you don't have Docker already installed, Docker Toolbox is a convenient package of the Docker binary, VirtualBox (which is used to house containers) and a GUI called Kitematic. Download the version for your operating system here: [https://www.docker.com/docker-toolbox](https://www.docker.com/docker-toolbox)
