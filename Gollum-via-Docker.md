@@ -1,4 +1,17 @@
-A Gollum wiki can be run inside a Docker container on Windows, Mac, or Linux. The official Docker image on Dockerhub for Gollum is [gollumwiki/gollum](https://hub.docker.com/r/gollumwiki/gollum/tags). You can pull it simply via: `docker pull gollumwiki/gollum:latest`. This will download the latest image, based the  `master` branch on GitHub. (Note: although we try to keep `master` stable, it may in rare cases briefly fail to run properly.)
+# Running Gollum viaDocker
+
+A Gollum wiki can be run inside a Docker container on Windows, Mac, or Linux. The official Docker image on Dockerhub for Gollum is [gollumwiki/gollum](https://hub.docker.com/r/gollumwiki/gollum/tags).
+
+Simply pull it, for example:
+
+* `docker pull gollumwiki/gollum:v5.3`
+* `docker pull gollumwiki/gollum:master`
+
+The image tagged master is based on the github master branch, and is deployed to DockerHub whenever an update to that branch passes the build.
+
+**Note**: we have stopped using latest tag to avoid confusion that can occur when using this tag name. Please use the versioned tags, or the master tag for an image that includes the latest features and bugfixes.
+
+# Building your own Docker image
 
 The following guide is aimed at those who want to create their own image, and assumes a minimal working knowledge of Docker. Note that there are also some ready-to-use 3rd Party Docker images at docker Hub. See [below](#3rd-party-docker-images-at-docker-hub).
 
