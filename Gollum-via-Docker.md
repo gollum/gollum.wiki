@@ -1,15 +1,30 @@
 # Running Gollum via Docker
 
+**Note**: we have stopped using latest tag to avoid confusion that can occur when using this tag name. Please use the versioned tags, or the `master` tag for an image that includes the latest features and bugfixes.
+
 A Gollum wiki can be run inside a Docker container on Windows, Mac, or Linux. The official Docker image on Dockerhub for Gollum is [gollumwiki/gollum](https://hub.docker.com/r/gollumwiki/gollum/tags).
 
-Simply pull it, for example:
+### Pulling
+
+For example:
 
 * `docker pull gollumwiki/gollum:v5.3`
 * `docker pull gollumwiki/gollum:master`
 
 The image tagged `master` is based on [the github `master` branch](https://github.com/gollum/gollum), and is deployed to DockerHub whenever an update to that branch passes the build.
 
-**Note**: we have stopped using latest tag to avoid confusion that can occur when using this tag name. Please use the versioned tags, or the `master` tag for an image that includes the latest features and bugfixes.
+### Running
+
+After pulling, the following will allow you to access your wiki at http://127.0.0.1:4567/ on the host machine:
+
+* `docker run --rm -p 4567:4567 -v $(pwd):/wiki gollumwiki/gollum:master`
+  * `-v $(pwd):/wiki` tells Docker to use the current working directory as the git repository you want to serve your wiki from
+  * alternatively e.g. `-v /path/to/my/git/repo:/wiki`
+  * add the `-d` flag to the command **before** the image name (`gollumwiki/gollum:tagname`) to run Gollum in the background
+
+Any flags **after** the image name (`gollumwiki/gollum:tagname`) will be passed to the `gollum` command, so you can use all of [Gollum's command line options](https://github.com/gollum/gollum#configuration). For example:
+
+`docker run --rm -p 4567:4567 -v $(pwd):/wiki gollumwiki/gollum:master --mathjax --h1-title`
 
 # Building your own Docker image
 
