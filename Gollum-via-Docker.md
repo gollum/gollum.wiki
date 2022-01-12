@@ -1,4 +1,4 @@
-# Running Gollum viaDocker
+# Running Gollum via Docker
 
 A Gollum wiki can be run inside a Docker container on Windows, Mac, or Linux. The official Docker image on Dockerhub for Gollum is [gollumwiki/gollum](https://hub.docker.com/r/gollumwiki/gollum/tags).
 
@@ -62,7 +62,7 @@ This will bind our current folder as a symlink to the container's `/wiki` folder
 ## Accessing the Gollum GUI
 * Access the GUI using the web browser [http://127.0.0.1:4567](http://127.0.0.1:4567) or the IP:4567 of the VirtualBox host.
 
-## 3rd Party Docker images at Docker Hub
+# 3rd Party Docker images at Docker Hub
 
 There are a couple of [ready-to-use Gollum Docker Images to be found at Docker Hub](https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=gollum&starCount=0). A quick overview
 
