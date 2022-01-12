@@ -7,9 +7,9 @@ Simply pull it, for example:
 * `docker pull gollumwiki/gollum:v5.3`
 * `docker pull gollumwiki/gollum:master`
 
-The image tagged master is based on the github master branch, and is deployed to DockerHub whenever an update to that branch passes the build.
+The image tagged `master` is based on [the github `master` branch](https://github.com/gollum/gollum), and is deployed to DockerHub whenever an update to that branch passes the build.
 
-**Note**: we have stopped using latest tag to avoid confusion that can occur when using this tag name. Please use the versioned tags, or the master tag for an image that includes the latest features and bugfixes.
+**Note**: we have stopped using latest tag to avoid confusion that can occur when using this tag name. Please use the versioned tags, or the `master` tag for an image that includes the latest features and bugfixes.
 
 # Building your own Docker image
 
