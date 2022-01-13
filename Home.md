@@ -102,7 +102,7 @@ Or to disambiguate:
 Gollum's links resolve in the following way:
 * a link `[[Foo]]` will try to find a matching page `Foo` **in the same directory as the linking page**.
 * If you have a file `Foo` in your repository root, and want to link to it from a page inside a subdirectory (e.g. `Subir/Bar`), use an absolute path: `[[/Foo]]`.
-  * When using Gollum's `--global-tag-lookup` option, a link `[[Foo]]` will resolve the first page with filename `Foo` *anywhere* in the wiki (still looking in the same directory, first). This mimics the behavior of older Gollum versions.
+  * When using Gollum's `--lenient-tag-lookup` option, a link `[[Foo]]` will resolve the first page with filename `Foo` *anywhere* in the wiki (still looking in the same directory, first). This mimics the behavior of older Gollum versions.
 
 In previous versions of gollum, there were various limitations regarding filenames and internal linking that have been removed in version 5.0. See [here](https://github.com/gollum/gollum/wiki/5.0-release-notes#filename-handling) for an overview of the changes.
 
