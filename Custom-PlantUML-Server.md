@@ -45,9 +45,9 @@ If the PlantUML server is on a different location you can change the default by 
 option configuration to the wiki_options object in your `config.rb` file for gollum (do not forget to use the `--config` option when starting gollum!):
 
 ```ruby
-wiki_options = {
-  :plantuml_url  => "http://yourplantumlserver.com/plantuml/png"
-}
+Gollum::Filter::PlantUML.configure do |config|
+    config.url = "http://yourplantumlserver.com/plantuml/png"
+end
 ```
 
 Note: the server url must **not** have a trailing slash!
