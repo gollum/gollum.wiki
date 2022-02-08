@@ -70,6 +70,20 @@ Gollum allows you to add a header, sidebar and footer to pages. They will most p
 
 Using the `--template-page` option, you can also use `_Template` file that will be used as the template for creating new pages. You can have different `_Template` files in different directories.
 
+## Template Filter
+
+Placeholders could be used in templates as well, here's an example:
+
+In `config.rb`:
+``` ruby
+Gollum::TemplateFilter.add_filter('{{current_date}}', & -> () { Time.now.strftime("%Y-%m-%d") })
+```
+
+In your template:
+```markdown
+# Daily Log, {{current_date}}
+```
+
 # PAGE SANITIZATION
 
 For security and compatibility reasons, Gollum pages may not contain custom CSS, JavaScript, and potentially dangerous or unknown HTML markup. They will be stripped from the generated HTML. See the [Security](https://github.com/gollum/gollum/wiki/Security) page for more information.
