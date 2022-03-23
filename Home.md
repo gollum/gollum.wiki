@@ -72,7 +72,7 @@ Using the `--template-page` option, you can also use `_Template` file that will 
 
 ## Template Filter
 
-Placeholders could be used in templates as well, here's an example:
+Placeholders can be used in templates as well, here's an example:
 
 In `config.rb`:
 ``` ruby
