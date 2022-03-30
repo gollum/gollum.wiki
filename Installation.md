@@ -63,11 +63,14 @@ gem install gollum
 :information_source: Alternatively prefix each command with `sudo` if you've configured `sudo` on your debian machine.
 
 ## CentOS 7
-Install `gollum` system-wide.
+Install `gollum` system-wide up to v2.7.0, from there ruby has to be upgraded beyond version from official repos (v2.0) 
 ```
 sudo yum group install "Development Tools"
 sudo yum install ruby ruby-devel libicu libicu-devel zlib zlib-devel git
-sudo gem install gollum
+sudo yum install cmake3
+sudo yum remove  cmake
+sudo ln -s /usr/bin/cmake3 /usr/bin/cmake
+sudo gem install gollum -v 2.7.0
 ```
 
 ## CentOS 8
