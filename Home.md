@@ -7,6 +7,7 @@ Welcome to the Gollum wiki! See the documentation below, or view [screenshots](S
 1. [Hotkeys](#hotkeys)
 1. [Setting page titles](#page-titles)
 1. [Using subpages](#subpages)
+1. [Template Filter](#template-filter)
 1. [Page sanitization (security note)](#page-sanitization)
 1. [Gollum tags](#tags)
 1. [Gollum code blocks](#code-blocks)
@@ -72,17 +73,52 @@ Using the `--template-page` option, you can also use `_Template` file that will 
 
 ## Template Filter
 
-Placeholders can be used in templates as well, here's an example:
+A template filter is a function used to replace placeholders in templates with the content it returns.
 
-In `config.rb`:
-``` ruby
+### Example
+
+#### Simple template filter
+
+A template filter named `current_date` that returns the current date in the format `%Y-%m-%d`:
+```ruby
+# in config.rb
+
 Gollum::TemplateFilter.add_filter('{{current_date}}', & -> () { Time.now.strftime("%Y-%m-%d") })
 ```
 
-In your template:
+Example use in a template (`_Template.md`):
 ```markdown
 # Daily Log, {{current_date}}
 ```
+
+On the day of `2022-04-25`, it will be rendered into:
+
+```markdown
+# Daily Log, 2022-04-25
+```
+
+#### Context-aware template filter
+
+**added in vTBD**
+
+A template filter named `page_name` that returns the name of the page being created:
+
+```ruby
+# in config.rb
+
+Gollum::TemplateFilter.add_filter("{{page_name}}", & -> (page) { page.name })
+```
+
+Example use in your template (`_Template.md`):
+```markdown
+# Daily Log, {{page_name}}
+```
+
+If you are creating a page named `2022-04-25.md`, the content of the page will be filled with:
+```
+# Daily Log, 2022-04-25
+```
+
 
 # PAGE SANITIZATION
 
