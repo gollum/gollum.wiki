@@ -1,1 +1,1 @@
-me new sidebar
+<<Global()>>
