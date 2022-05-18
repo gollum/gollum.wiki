@@ -65,7 +65,7 @@ git init
 * If you are not in the `~/my-gollum-wiki` location, then go there first
 
 ```
-docker run --rm --name gollum -d -v $(pwd):/wiki -p 4567:4567 gollumwiki/gollum:latest
+docker run --rm --name gollum -d -v $(pwd):/wiki -p 4567:4567 gollumwiki/gollum:master
 ```
 The docker image will be pulled down if necessary, then will go into the background.
 
