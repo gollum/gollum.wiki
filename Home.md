@@ -18,6 +18,7 @@ Welcome to the Gollum wiki! See the documentation below, or view [screenshots](S
 1. [Bibliographies, citations, and footnotes](#bibliographies-citations-and-footnotes)
 1. [CriticMarkup](#CriticMarkup-Annotations)
 1. [Redirects](#redirects)
+1. [HTML Elements](#HTML-Elements)
 1. [Authentication](#authentication)
 1. [Miscellaneous Features](#miscellaneous-features)
 1. [Migrating From Other Wikis](#migrating-from-other-wikis)
@@ -474,6 +475,18 @@ tobemoved.md: wastobemoved.md
 ```
 
 This feature is enabled by default. Setting `:redirects_enabled` to false in `config.rb` will disable this feature.
+
+# HTML Elements
+
+The ```commonmarker``` processor has HTML elements (e.g. the ```<detail>``` tag) turned off by default for safety reasons. You can change this by overriding the settings for ```commonmarker``` in Gollum's ```config.rb``` by adding:
+
+```
+GitHub::Markup::Markdown::MARKDOWN_GEMS['commonmarker'] = proc { |content, options: {}|
+  CommonMarker.render_html(content, [:UNSAFE, :GITHUB_PRE_LANG], [:tagfilter, :autolink, :table, :strikethrough])
+}
+```
+
+This should be OK from a safety perspective as Gollum implements its own sanitization. See this [issue](https://github.com/gollum/gollum/issues/1825) for the associated discussion.
 
 # Authentication
 
