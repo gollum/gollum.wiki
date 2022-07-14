@@ -15,7 +15,7 @@ version: "3.7"
 
 services:
   gollum:
-    image: gollumorg/gollum
+    image: gollumwiki/gollum:master
     restart: always
     ports:
       - "80:4567/tcp"
