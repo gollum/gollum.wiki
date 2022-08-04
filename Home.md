@@ -195,7 +195,7 @@ Identical to linking external resources, but the URLs must be paths:
 * Either a relative path, e.g. `docs/diagram.png`. Relative paths point to a file relative to the page, where the link is defined. They must **not** be prefixed with a slash.
 * Or an absolute path, e.g. `/docs/diagram.png`. Absolute paths point to a file relative to Gollum repository's root. They must be prefixed with a slash.
 
-### Linking internal images.
+### Linking internal images
 
 Identical to linking internal files, but also supports several special attributes:
 
