@@ -8,7 +8,7 @@ A Gollum wiki can be run inside a Docker container on Windows, Mac, or Linux. Th
 
 For example:
 
-* `docker pull gollumwiki/gollum:v5.3`
+* `docker pull gollumwiki/gollum:v5.3.0`
 * `docker pull gollumwiki/gollum:master`
 
 The image tagged `master` is based on [the github `master` branch](https://github.com/gollum/gollum), and is deployed to DockerHub whenever an update to that branch passes the build.
