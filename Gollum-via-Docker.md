@@ -17,7 +17,7 @@ The image tagged `master` is based on [the github `master` branch](https://githu
 
 After pulling, the following will allow you to access your wiki at http://127.0.0.1:4567/ on the host machine:
 
-* `docker run --rm -p 4567:4567 -v $(pwd):/wiki gollumwiki/gollum:master`
+* `docker run --rm -p 4567:4567 -v $(pwd):/wiki gollumwiki/gollum:v5.3.0`
   * `-v $(pwd):/wiki` tells Docker to use the current working directory as the git repository you want to serve your wiki from
   * alternatively e.g. `-v /path/to/my/git/repo:/wiki`
   * add the `-d` flag to the command **before** the image name (`gollumwiki/gollum:tagname`) to run Gollum in the background
