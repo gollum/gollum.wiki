@@ -8,9 +8,6 @@ Based on the 5.x release.
 1. [Right To Left Languages](#right-to-left-languages)
 1. [Numbered Headings](#numbered-headings)
 
-![image](https://user-images.githubusercontent.com/7255188/198902777-07441c27-c35a-4dc1-b806-91ffa1908d2a.png)
-
-
 # General
 
 ### Viewing and Editing Pages, GlobalTOC Macro
