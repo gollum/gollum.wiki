@@ -427,27 +427,29 @@ To enable mathematical expressions in Gollum, start it with the `--mathjax` opti
 **Examples:**
 * Inline math:  
     ```
-    \\\(2^2\\\)
+    $a+b$ # Recommended syntax!
+    \\(a*b\\)
     ```
 * Display math:  
     ```text
-    $$2^2$$
-    \\\[2^2\\\]
+    $$2^2$$ # Recommended syntax!
+    \\[a/b\\] 
     ```
+**NB: It is recommended to use the `$` and `$$` syntax, as Markdown and other page formats may interpret backslashes as escape characters.** It can thus be [unclear how many backslashes to use](https://github.com/gollum/gollum/issues/1765#issuecomment-1312812021).
 
 By default, Gollum uses the `TeX-AMS-MML_HTMLorMML` config with the `autoload-all` extension. You can also set your own mathjax configuration by comitting a file named `mathjax.config.js` to the root of the repository and it will automagically be used.  
 
-Here is an example `mathjax.config.js` that will use one `\` instead of three `\\\` to begin a mathjax formula:
+Here is the default configuration used by Gollum, which you can adapt for your own `mathjax.config.js`:
 
 ```javascript
-window.MathJax = {
-  tex2jax: {
-    inlineMath: [['$', '$'], ['\(', '\)']],
-    displayMath: [['$$', '$$'], ['\[', '\]']],
-    processEscapes: true
-  },
-  TeX: {extensions: ['autoload-all.js']}
-};
+    window.MathJax = {
+      tex2jax: {
+        inlineMath:  [ ['$','$'], ['\\(','\\)'] ], # Double backslashes because backslash is an escape character in JavaScript strings
+        displayMath: [ ['$$','$$'], ['\\[','\\]'] ],
+        processEscapes: true
+      },
+      TeX: { extensions: ["autoload-all.js"] }
+    };
 ```
 
 
