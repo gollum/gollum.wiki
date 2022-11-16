@@ -406,6 +406,19 @@ See the result [here](Screenshots#tibetan).
 
 # DIAGRAMS
 
+## Mermaid diagrams
+
+You can use [Mermaid](https://mermaid-js.github.io/) to render diagrams by running Gollum with the `--mermaid` option, and defining a diagram e.g as follows:
+
+<pre>
+```mermaid
+sequenceDiagram
+    Alice->>John: Hello John, how are you?
+    John-->>Alice: Great!
+    Alice-)John: See you later!
+```
+</pre>
+
 ## PlantUML diagrams
 
 If you install and configure your own [PlantUML server](https://github.com/gollum/gollum/wiki/Custom-PlantUML-Server), Gollum can render PlantUML diagrams from source on a page. Courtesy of [PlantUML](http://plantuml.sourceforge.net/). For example:
