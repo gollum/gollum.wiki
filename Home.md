@@ -14,7 +14,7 @@ Welcome to the Gollum wiki! See the documentation below, or view [screenshots](S
 1. [Gollum code blocks](#code-blocks)
 1. [Gollum macros](#macros)
 1. [YAML Metadata for Pages](#metadata)
-1. [Gollum diagrams](#diagrams)
+1. [Diagrams](#diagrams)
 1. [Mathematics](#mathematics)
 1. [Bibliographies, citations, and footnotes](#bibliographies-citations-and-footnotes)
 1. [CriticMarkup](#CriticMarkup-Annotations)
