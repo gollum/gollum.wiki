@@ -1,6 +1,6 @@
 Below is an example of settings you can change using a `config.rb` file. Don't forget to run Gollum with the `--config` flag to use the config file. The options below can also be used inside a `config.ru` file when [[running Gollum as a Rack app|Gollum-via-Rack]].
 
-From within a config file, you can also override Gollum's functionality by redefining constants or subclassing. For example, you can customize the way Gollum [[handles different page formats|Formats-and-extensions#customization]].
+From within a config file, you can also override Gollum's functionality by redefining constants or subclassing. For example, you can customize the way Gollum [[handles different page formats|Formats-and-extensions#customization]], or define [[how certain code blocks should be rendered|Custom-language-handlers]].
 
 ```ruby
   # Launch Gollum using a specific git adapter. See https://github.com/gollum/gollum/wiki/Git-adapters
