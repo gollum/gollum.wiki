@@ -19,6 +19,7 @@ Welcome to the Gollum wiki! See the documentation below, or view [screenshots](S
 1. [Bibliographies, citations, and footnotes](#bibliographies-citations-and-footnotes)
 1. [CriticMarkup](#CriticMarkup-Annotations)
 1. [Redirects](#redirects)
+1. [Automation via hooks](#automation-via-hooks)
 1. [HTML Elements](#HTML-Elements)
 1. [Authentication](#authentication)
 1. [Miscellaneous Features](#miscellaneous-features)
@@ -27,6 +28,8 @@ Welcome to the Gollum wiki! See the documentation below, or view [screenshots](S
 # CONFIGURATION
 
 See [here](https://github.com/gollum/gollum#configuration) for a list of Gollum's command line options, and [[here|Sample-config.rb]] for an example of how to set those options programmatically using a `config.rb` or `config.ru` file.
+
+Using a config file, you can also [[customize|Sample-config.rb#Customization]] a lot of Gollum's behavior.
 
 # HOTKEYS
 
@@ -495,6 +498,10 @@ tobemoved.md: wastobemoved.md
 ```
 
 This feature is enabled by default. Setting `:redirects_enabled` to false in `config.rb` will disable this feature.
+
+# Automation via hooks
+
+See [[Hooks]].
 
 # HTML Elements
 
