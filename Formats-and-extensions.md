@@ -114,7 +114,7 @@ Gollum::Markup.register(:asciidoc, asciidoc[:name], asciidoc)
 
 ### Example enabling support for Fountain
 
-Support for rendering Fountain Markup can be added by using Pandoc and the Pandoc lua filter for Fountain. Steps:
+Support for rendering [Fountain Markup](https://fountain.io/) can be added by using Pandoc and the Pandoc lua filter for Fountain. Steps:
 
 1. Install Pandoc
 1. `gem install pandoc-ruby`
