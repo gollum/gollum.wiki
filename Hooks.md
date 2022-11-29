@@ -5,7 +5,7 @@ Gollum also supports hooks: pieces of code, written by you, that are run when sp
   * `wiki` object is provided in the block (see example below).
 * `:post_commit`
   * ran immediately after each commit -- so a page creation, edit, file upload, etc.
-  * `Committer` object and SHA of the commit are proved to the block (see example below).
+  * `Committer` object and SHA of the commit are provided to the block (see example below).
 
 You can register multiple Hooks (i.e. multiple blocks of code to be ran) for each event. To register a Hook, add e.g. the following to your [[config.rb|Sample-config.rb]] (and don't forget to enable `--config`):
 
