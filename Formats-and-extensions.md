@@ -1,6 +1,6 @@
 Gollum supports several markup formats. When creating a new page, you can choose the target markup via a dropdown. This directly determines the new page's file extension (primary extension for the given markup). Also, Gollum has a predefined set of extensions for each markup.
 
-See [below](Customization) for instructions on how to customize formats.
+See [below](#Customization) for instructions on how to customize formats.
 
 All of the above can be displayed by invoking `puts Gollum::Markup.formats.inspect` in the context of Gollum:
 
