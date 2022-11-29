@@ -128,6 +128,6 @@ require 'pandoc-ruby'
 Gollum::Markup.register(
     :fountain, "Fountain", :extensions => ['fountain'],
     :enabled => Gollum::MarkupRegisterUtils::gem_exists?('pandoc-ruby'),
-    :render => proc {|content| ::PandocRuby.convert(content, f: fountain_lua, to: :html) }
+    :render => proc {|content| ::PandocRuby.convert(content, f: fountain_lua, to: :html) } # Note: support for the `:render =>` option requires gollum-lib >= 6.0
 )
 ```
