@@ -2,7 +2,13 @@ Below is an example of settings you can change using a `config.rb` file. Don't f
 
 ## Customization
 
-From within a config file, you can also override Gollum's functionality by redefining constants or subclassing. For example, you can customize the way Gollum [[handles different page formats|Formats-and-extensions#customization]], define [[Macros|Home#macros]], register [[Hooks]], or define [[how certain code blocks should be rendered|Custom-language-handlers]].
+From within a config file, you can also override Gollum's functionality by redefining constants or subclassing. For example, you can:
+
+* customize the way Gollum [[handles different page formats|Formats-and-extensions#customization]]
+* define [[Macros|Home#macros]]
+* register [[Hooks]]
+* define [[how certain code blocks should be rendered|Custom-language-handlers]]
+* define [[Template Filters|Home#template-filter]]
 
 ## Sample
 
