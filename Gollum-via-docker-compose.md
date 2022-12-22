@@ -1,15 +1,31 @@
-Create the root folder:
+**Please note:** the instructions below assume the following directory structure, with the actual git repository `wikidata` contained in the root directory `gollum-wiki`:
+
 ```
-mkdir -p /opt/gollum-wiki && cd /opt/gollum-wiki
+gollum-wiki $ tree -a
+.
+├── config.rb
+├── docker-compose.yml
+└── wikidata
+    ├── .git
+    └── Home.md
 ```
 
-Initialize the necessary files and repositories:
+If you want to place your `docker-compose.yml` and/or your `config.rb` file in the same directory as the wiki files, you need to change `docker-compose.yml` to reflect these different locations. So e.g. `${PWD}:/wiki` instead of `${PWD}/wikidata:/wiki`.
+
+### Instructions
+
+1. Create the root folder:
+```
+mkdir gollum-wiki && cd gollum-wiki
+```
+
+2. Initialize the necessary files and repositories:
 ```
 touch config.rb
 mkdir wikidata && git init wikidata
 ```
 
-Create `/opt/gollum-wiki/docker-compose.yml`:
+3. Create  `docker-compose.yml`:
 ```
 version: "3.7"
 
@@ -26,8 +42,4 @@ services:
       - "--config=/etc/gollum/config.rb"
 ```
 
-Start gollum in the background
-```
-cd /opt/gollum-wiki
-docker-compose up -d
-```
+4. Start gollum in the background: `docker-compose up -d`
