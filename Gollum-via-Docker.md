@@ -26,6 +26,7 @@ Any flags **after** the image name (`gollumwiki/gollum:tagname`) will be passed 
 
 `docker run --rm -p 4567:4567 -v $(pwd):/wiki gollumwiki/gollum:master --mathjax --h1-title`
 
+
 # Building your own Docker image
 
 The following guide is aimed at those who want to create their own image, and assumes a minimal working knowledge of Docker. Note that there are also some ready-to-use 3rd Party Docker images at docker Hub. See [below](#3rd-party-docker-images-at-docker-hub).
