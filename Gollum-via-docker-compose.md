@@ -25,7 +25,9 @@ touch config.rb
 mkdir wikidata && git init wikidata
 ```
 
-3. Create  `docker-compose.yml`:
+3. Fill the `config.rb` file [[with all your favourite options|Sample-config.rb]].
+
+4. Create  `docker-compose.yml`:
 ```
 version: "3.7"
 
@@ -42,4 +44,4 @@ services:
       - "--config=/etc/gollum/config.rb"
 ```
 
-4. Start gollum in the background: `docker-compose up -d`
+5. Start gollum in the background: `docker-compose up -d`
