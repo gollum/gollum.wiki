@@ -26,6 +26,9 @@ Any flags **after** the image name (`gollumwiki/gollum:tagname`) will be passed 
 
 `docker run --rm -p 4567:4567 -v $(pwd):/wiki gollumwiki/gollum:master --mathjax --h1-title`
 
+# Using docker-compose
+
+An example approach to using Gollum with `docker-compose` can be found [[here|https://github.com/gollum/gollum/wiki/Gollum-via-docker-compose]].
 
 # Building your own Docker image
 
