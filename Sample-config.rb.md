@@ -9,6 +9,7 @@ From within a config file, you can also override Gollum's functionality by redef
 * register [[Hooks]]
 * define [[how certain code blocks should be rendered|Custom-language-handlers]]
 * define [[Template Filters|Home#template-filter]]
+* set [[Global Metadata|Home#global-metadata]]
 
 ## Sample
 
