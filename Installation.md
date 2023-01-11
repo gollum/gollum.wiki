@@ -100,37 +100,26 @@ First, install [JRuby](https://www.jruby.org/download) and then:
 ## OS X
 Install `gollum` system-wide.
 
+Ensure you have X-Code command line utilities installed: ```
+xcode-select --install
+```
+
 ### Using Homebrew package manager
 
-This is based on [https://github.com/brianmario/charlock_holmes#homebrew]. Last tested on a Snow Leopard machine.
+The Homebrew installation path for Intel Macs is `/usr/local/opt` and for ARM based Macs it is `/opt/homebrew/opt` (from [https://docs.brew.sh/Installation]). The following is based on [https://github.com/brianmario/charlock_holmes#homebrew]. 
 
 ```
 brew install icu4c
-gem install charlock_holmes -- --with-icu-dir=/usr/local/opt/icu4c
+gem install charlock_holmes -- --with-icu-dir=/path/to/installed/icu4c --with-cxxflags=-std=c++11
 gem install gollum
 ```
 
-On Yosemite (10.10), there seem to be additional problems installing [nokogiri](https://github.com/sparklemotion/nokogiri) (more can be found [here](https://github.com/sparklemotion/nokogiri/issues/1235)). Working fix seems to be:
+To install with Native libraries see [https://nokogiri.org/tutorials/installing_nokogiri.html#macos]
 
 ```
-sudo gem install nokogiri -v '1.6.6.2' -- --use-system-libraries \
-     --with-xml2-include=/usr/include/libxml2 --with-xml2-lib=/usr/lib
+brew install libxml2 libxslt
+gem install nokogiri --platform=ruby -- --use-system-libraries
 ```
-
-#### macOS High Sierra
-
-```
-xcode-select --install
-brew install icu4c
-brew install libxml2
-sudo gem update --system
-sudo gem install charlock_holmes -- --with-icu-dir=/usr/local/opt/icu4c --with-cxxflags='-Wno-reserved-user-defined-literal -std=c++11'
-sudo gem install pkg-config
-sudo gem install -n /usr/local/bin nokogiri -- --use-system-libraries
-sudo gem install -n /usr/local/bin gollum
-```
-
-Use `--no-ri` with `gem install` to avoid the long waiting.
 
 ### Using MacPorts package manager
 
