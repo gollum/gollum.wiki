@@ -100,13 +100,14 @@ First, install [JRuby](https://www.jruby.org/download) and then:
 ## OS X
 Install `gollum` system-wide.
 
-Ensure you have X-Code command line utilities installed: ```
+Ensure you have X-Code command line utilities installed: 
+```
 xcode-select --install
 ```
 
 ### Using Homebrew package manager
 
-The Homebrew installation path for Intel Macs is `/usr/local/opt` and for ARM based Macs it is `/opt/homebrew/opt` (from [https://docs.brew.sh/Installation]). The following is based on [https://github.com/brianmario/charlock_holmes#homebrew]. 
+The Homebrew installation path for Intel Macs is `/usr/local/opt` and for ARM based Macs it is `/opt/homebrew/opt` (from [https://docs.brew.sh/Installation](https://docs.brew.sh/Installation)). The following is based on [https://github.com/brianmario/charlock_holmes#homebrew](https://github.com/brianmario/charlock_holmes#homebrew). 
 
 ```
 brew install icu4c
@@ -114,7 +115,7 @@ gem install charlock_holmes -- --with-icu-dir=/path/to/installed/icu4c --with-cx
 gem install gollum
 ```
 
-To install with Native libraries see [https://nokogiri.org/tutorials/installing_nokogiri.html#macos]
+To install with Native libraries see [https://nokogiri.org/tutorials/installing_nokogiri.html#macos](https://nokogiri.org/tutorials/installing_nokogiri.html#macos)
 
 ```
 brew install libxml2 libxslt
