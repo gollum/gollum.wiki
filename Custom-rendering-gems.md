@@ -27,7 +27,7 @@ end
 
 Apart from adding new custom rendering gems, you can also change the default settings that `github-markup` and `gollum` use.
 
-## Turning asciidoctor's safe mode on
+## Chaing asciidoctor's default settings
 ```ruby
 GitHub::Markup.markups.reject! {|_name, markup| markup.regexp.to_s == '(?-mix:adoc|asc(iidoc)?)' }
 
