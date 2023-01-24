@@ -8,4 +8,4 @@ module Gollum
   end
 end
 ```
-See the `markups.rb` file in [gollum-lib](https://github.com/gollum/gollum-lib/) for the ways in which various formats are registered with gollum.
+See the `markups.rb` file in [gollum-lib](https://github.com/gollum/gollum-lib/) for the ways in which various formats are registered with gollum. See [[Custom-rendering-gems]] for more customization options,
