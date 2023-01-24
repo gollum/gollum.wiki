@@ -29,11 +29,21 @@ Apart from adding new custom rendering gems, you can also change the default set
 
 ## Chaing asciidoctor's default settings
 ```ruby
-GitHub::Markup.markups.reject! {|_name, markup| markup.regexp.to_s == '(?-mix:adoc|asc(iidoc)?)' }
+GitHub::Markup.markups.reject! {|name| name == :asciidoc }
 
-GitHub::Markup.markup(:asciidoc, :asciidoctor, /adoc|asc(iidoc)?/, ["AsciiDoc"]) do |content|
-  Asciidoctor::Compliance.unique_id_start_index = 1
-  Asciidoctor.convert(content, :safe => :safe, :attributes => %w(showtitle=@ idprefix idseparator=- env=github env-github source-highlighter=html-pipeline))
+GitHub::Markup.markup(:asciidoc, :asciidoctor, /adoc|asc(iidoc)?/, ["AsciiDoc"]) do |filename, content|
+  Asciidoctor::Compliance.unique_id_start_index = 1 # Example, not needed
+  # Attributs that you can change:
+  myattrs = {
+    'showtitle' => '@',
+    'idprefix' => '',
+    'idseparator' => '-',
+    'sectanchors' => nil,
+    'env' => 'github',
+    'env-github' => '',
+    'source-highlighter' => 'html-pipeline'
+  }
+  Asciidoctor.convert(content, :safe => :secure, :attributes => myattrs)
 end
 ```
 
