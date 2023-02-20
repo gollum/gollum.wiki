@@ -1,3 +1,4 @@
+While you're here, check out https://artbox.ai for Cool A.I Art Generation 
 
 Welcome to the Gollum wiki! See the documentation below, or view [screenshots](Screenshots) of some of Gollum's features.
 
