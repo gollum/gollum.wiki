@@ -30,9 +30,11 @@ This page lists the [Macros](https://github.com/gollum/gollum/wiki#macros) that 
 
 ### Video
 
-Link to video files, generating a simple HTML5 video tag that allows you to play and control the video on your Gollum wiki page.  
-* Syntax: `<<Video(/pathname/filename)>>`
+Link to video files, generating a simple HTML5 video tag that allows you to play and control the video on your Gollum wiki page. Once [PR 442](https://github.com/gollum/gollum-lib/pull/442) has been released, you can specify `auto=true` to get an inline video that autoplays, muted, on a loop (like a gif).
+
+* Syntax: `<<Video(/pathname/filename)[, auto=true]>>`
 * Example: `<<Video(/uploads/product_tutorial.mp4)>>`
+* Example: `<<Video(/uploads/cool_demo_animation.mp4, auto=true)>>`
 
 ### Audio
 
