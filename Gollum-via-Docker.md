@@ -96,3 +96,14 @@ There are a couple of [ready-to-use Gollum Docker Images to be found at Docker H
 * [cloudogu/smeagol](https://github.com/cloudogu/smeagol): Gollum in JRuby, CAS, SCMManager, Support for Multiple Repos
 * [schnatterer/gollum-galore](https://hub.docker.com/r/schnatterer/gollum-galore/): Gollum & Caddy (Other Options: NGINX, Traefik); Alpine; HTTPS, HTTP2, GZIP, BasicAuth, etc. ; Openshift v3 Example;
 * [adtac/gollum-alpine](https://hub.docker.com/r/adtac/gollum-alpine/): Gollum in a simple alpine-based Docker image with nothing extra.
+
+# Podman
+
+Using Podman in rootless mode on a SELinux-enabled system (e.g. Fedora), you may have to do something like this:
+
+```sh
+podman pull gollumwiki/gollum:master
+podman run --name gollum --rm --security-opt label=disable --userns=keep-id -v "${PWD}":/wiki -p 4567:4567 gollumwiki/gollum:master
+```
+
+`--userns=keepid` is needed if using a image built after [ad6d910](https://github.com/gollum/gollum/commit/ad6d91097ddc0d457f36b8db8015f491c57295ea). Check the owner of `/wiki` inside the container; it should be `www-data`.
