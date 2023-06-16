@@ -227,7 +227,7 @@ All of these attributes can be combined together simply by separating them with 
 
 ## Include tag
 
-As opposed to the link tag, this one is dedicated to pages, has a special syntax and includes a page into another, rather than linking it:
+Include the contents of a page into another (aka transclusion), rather than linking it:
 ```
 [[include:path-to-page]]
 ```
@@ -313,7 +313,7 @@ Additionally, you can syntax highlight a file from your repository. Naturally, w
     
     ```ruby:/lib/gollum/app.rb```
 
-In this case, the `/lib/gollum/app.rb` file will be included in the page, and syntax highlighted.
+In this case, the `/lib/gollum/app.rb` file will be included in the page (transclusion), and syntax highlighted.
 
 # MACROS
 
