@@ -21,7 +21,7 @@ Welcome to the Gollum wiki! See the documentation below, or view [screenshots](S
 1. [Redirects](#redirects)
 1. [Automation via hooks](#automation-via-hooks)
 1. [HTML Elements](#HTML-Elements)
-1. [Authentication](#authentication)
+1. [Users and Authentication](#users-and-authentication)
 1. [Miscellaneous Features](#miscellaneous-features)
 1. [Migrating From Other Wikis](#migrating-from-other-wikis)
 
@@ -515,11 +515,18 @@ GitHub::Markup::Markdown::MARKDOWN_GEMS['commonmarker'] = proc { |content, optio
 
 This should be OK from a safety perspective as Gollum implements its own sanitization. See this [issue](https://github.com/gollum/gollum/issues/1825) for the associated discussion.
 
-# Authentication
+# Users and Authentication
 
-Out of the box, Gollum doesn't support user authentication.
+## Users
 
-A separate project exists, [OmniGollum](https://github.com/arr2036/omnigollum), that adds OmniAuth for Gollum.  With OmniGollum one can add numerous OAuth providers (Github, Google, etc) to perform authentication.
+You can customize Gollum to dynamically or statically set the values for the author info (name and email) of a commit using a [middleware](Gollum-via-Rack#Setting-author-info-and-commit-notes-using-middleware). Authentication solutions like OmniGollum and gollum-auth (see [below](#authentication)) offer this feature out of the box.
+
+## Authentication
+
+Out of the box, Gollum doesn't support user authentication. Separate projects exists that add various kinds of authentication to Gollum:
+
+* [OmniGollum](https://github.com/arr2036/omnigollum) adds OmniAuth for Gollum.  With OmniGollum one can add numerous OAuth providers (Github, Google, etc) to perform authentication.
+* [gollum-auth](https://github.com/bjoernalbers/gollum-auth) provides HTTP basic auth for Gollum.
 
 There are some third party guides to add secure authentication to Gollum via OmniGollum:
 
