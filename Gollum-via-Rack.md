@@ -66,7 +66,7 @@ session['gollum.author'] = {
 session['gollum.note'] = "My commit note"
 ```
 
-Note that authentication solutions like OmniGollum and gollum-auth (see [here](https://github.com/gollum/gollum/wiki#authentication)) offer support for this out of the box.
+Note that authentication solutions like OmniGollum and gollum-auth (see [here](https://github.com/gollum/gollum/wiki#authentication)) offer support for setting author info out of the box.
 
 You could also use the Sinatra `before` method inside a `config.ru` or `config.rb` to set author info and commit notes:
 
