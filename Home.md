@@ -538,6 +538,7 @@ There are some third party guides to add secure authentication to Gollum via Omn
 * [[Right To Left Language Support|5.0 Release Notes#support-for-right-to-left-direction-text]] (RTL)
 * [[Edit Sections|5.0-release-notes#editable-sections]] | [[Screenshot|Screenshots#viewing-and-editing-pages-globaltoc-macro]]
 * [[RSS Feed|5.0-release-notes#rss-feed]]
+* Download raw page contents by appending `?raw` to a URL, e.g.: `http://localhost:4567/Bilbo.md?raw`
 
 # Migrating From Other Wikis
 
