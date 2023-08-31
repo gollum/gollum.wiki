@@ -56,7 +56,7 @@ run Precious::MapGollum.new(sub_dir)
 
 # Setting author info and commit notes using middleware
 
-You can customize the author info (name and email) used to save commits, as well as adding [git notes](https://git-scm.com/docs/git-notes) to commits, inside a Rack middleware. To do this, your middle ware needs to modify the `session` Hash inside the Rack request as illustrated below:
+You can customize the author info (name and email) used to save commits, as well as adding [git notes](https://git-scm.com/docs/git-notes) to commits, inside a Rack middleware. To do this, your middleware needs to modify the `session` Hash inside the Rack request as illustrated below:
 
 ```ruby
 session['gollum.author'] = {
