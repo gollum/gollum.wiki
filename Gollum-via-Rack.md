@@ -12,7 +12,6 @@ Precious::App.set(:default_markup, :markdown) # set your favorite markup languag
 Precious::App.set(:wiki_options, wiki_options)
 run Precious::App
 ```
-Your Rack middleware can pass author details to Gollum in a Hash in the session under the `gollum.author` key.
 
 ## The options hash
 
@@ -53,4 +52,32 @@ sub_dir = 'my-www-sub-folder'
 Precious::App.set :wiki_options, { base_path: sub_dir } # this does nothing but helps remembering this setting
 
 run Precious::MapGollum.new(sub_dir)
+```
+
+# Setting author info and commit notes using middleware
+
+You can customize the author info (name and email) used to save commits, as well as adding [git notes](https://git-scm.com/docs/git-notes) to commits, inside a Rack middleware. To do this, your middle ware needs to modify the `session` Hash inside the Rack request as illustrated below:
+
+```ruby
+session['gollum.author'] = {
+  :name => "Bilbo",
+  :email => "bilbo@shire.org",
+}
+session['gollum.note'] = "My commit note"
+```
+
+Note that authentication solutions like OmniGollum and gollum-auth (see [here](https://github.com/gollum/gollum/wiki#authentication)) offer support for this out of the box.
+
+You could also use the Sinatra `before` method inside a `config.ru` or `config.rb` to set author info and commit notes:
+
+```ruby
+class Precious::App
+    before do
+        session['gollum.author'] = {
+            :name => "Bilbo",
+            :email => "bilbo@shire.org",
+        }
+        session['gollum.note'] = "My commit note"
+    end
+end
 ```
