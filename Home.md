@@ -22,6 +22,7 @@ Welcome to the Gollum wiki! See the documentation below, or view [screenshots](S
 1. [Automation via hooks](#automation-via-hooks)
 1. [HTML Elements](#HTML-Elements)
 1. [Users and Authentication](#users-and-authentication)
+1. [RSS Feed](#rss-feed)
 1. [Miscellaneous Features](#miscellaneous-features)
 1. [Migrating From Other Wikis](#migrating-from-other-wikis)
 
@@ -533,11 +534,18 @@ There are some third party guides to add secure authentication to Gollum via Omn
 - [Installing Gollum with SSL authentication and Disqus comments on Ubuntu](https://projects.davidplanella.org/open-source/gollum-wiki-installation#adding-secure-authentication) by David Planella
 - [Gollum authentication guide](http://ronnieroller.com/Gollum) by Ronnie Roller
 
+# RSS Feed
+
+Under `/gollum/feed/`, you can find an RSS (v2.0) feed of the latest changes to the wiki. It shows the most recent X changes, where X is determined by the `:pagination_count` option (10 by default). You can change this option in a `config.rb`:
+
+```ruby
+Precious::App.wiki_options[:pagination_count] = 15
+```
+
 # Miscellaneous Features
 
 * [[Right To Left Language Support|5.0 Release Notes#support-for-right-to-left-direction-text]] (RTL)
 * [[Edit Sections|5.0-release-notes#editable-sections]] | [[Screenshot|Screenshots#viewing-and-editing-pages-globaltoc-macro]]
-* [[RSS Feed|5.0-release-notes#rss-feed]]
 * Download raw page contents by appending `?raw` to a URL, e.g.: `http://localhost:4567/Bilbo.md?raw`
 
 # Migrating From Other Wikis
