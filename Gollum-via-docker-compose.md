@@ -35,7 +35,7 @@ git config --file gitconfig --add safe.directory /wiki
 
 Without this, you will get this error when trying to access your gollum wiki: `repository path '/wiki/' is not owned by current user`. See the [GitHub CVE-2022-24765 announcement](https://github.blog/2022-04-12-git-security-vulnerability-announced/) for more details.
 
-4. Create  `docker-compose.yml`:
+5. Create  `docker-compose.yml`:
 ```
 version: "3.7"
 
@@ -53,4 +53,4 @@ services:
       - "--config=/etc/gollum/config.rb"
 ```
 
-5. Start gollum in the background: `docker-compose up -d`
+6. Start gollum in the background: `docker-compose up -d`
