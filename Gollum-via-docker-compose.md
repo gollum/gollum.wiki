@@ -5,6 +5,7 @@ gollum-wiki $ tree -a
 .
 ├── config.rb
 ├── docker-compose.yml
+├── gitconfig
 └── wikidata
     ├── .git
     └── Home.md
@@ -21,11 +22,18 @@ mkdir gollum-wiki && cd gollum-wiki
 
 2. Initialize the necessary files and repositories:
 ```
-touch config.rb
+touch config.rb gitconfig
 mkdir wikidata && git init wikidata
 ```
 
 3. Fill the `config.rb` file [[with all your favourite options|Sample-config.rb]].
+
+4. Mark the container's `/wiki` directory as safe for the container user (`www-data`) to trust.
+```
+git config --file gitconfig --add safe.directory /wiki
+```
+
+Without this, you will get this error when trying to access your gollum wiki: `repository path '/wiki/' is not owned by current user`. See the [GitHub CVE-2022-24765 announcement](https://github.blog/2022-04-12-git-security-vulnerability-announced/) for more details.
 
 4. Create  `docker-compose.yml`:
 ```
@@ -39,6 +47,7 @@ services:
       - "80:4567/tcp"
     volumes:
       - ${PWD}/config.rb:/etc/gollum/config.rb
+      - ${PWD}/gitconfig:/home/www-data/.gitconfig
       - ${PWD}/wikidata:/wiki
     command:
       - "--config=/etc/gollum/config.rb"
