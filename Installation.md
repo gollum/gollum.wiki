@@ -81,6 +81,13 @@ sudo yum group install "Development Tools"
 sudo yum install ruby ruby-devel libicu libicu-devel zlib zlib-devel git cmake openssl-devel
 sudo gem install gollum
 ```
+## Fedora 39
+Install gollum system wide:
+```
+dnf groupinstall "Development Tools"
+dnf install cmake gcc-g++ git libicu-devel libicu libyaml-devel openssl-devel ruby-devel ruby zlib-devel zlib
+gem install gollum
+```
 
 ## Alpine
 
