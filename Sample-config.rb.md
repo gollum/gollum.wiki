@@ -12,6 +12,13 @@ From within a config file, you can also override Gollum's functionality by redef
 
 ## Sample
 
+Note that most of the options below have equivalents command line switches, with the exception of some:
+
+* `:default_keybinding:
+* `:follow_renames`
+* `:local_time`
+
+
 ```ruby
   # Launch Gollum using a specific git adapter. See https://github.com/gollum/gollum/wiki/Git-adapters
   # Default: rugged
