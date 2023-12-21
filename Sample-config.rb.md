@@ -26,8 +26,6 @@ From within a config file, you can also override Gollum's functionality by redef
   wiki_options = {
 
     ##############################################################################
-    # Command line option equivalents
-
     #-----------------------------------------------------------------------------
 
     #-----------------------------------------------------------------------------
@@ -82,6 +80,12 @@ From within a config file, you can also override Gollum's functionality by redef
     #css: true,
 
     #-----------------------------------------------------------------------------
+    # What should the default keybinding be on the edit page? Note: the editor will anyway remember the last choice the user made, so this is only to specify the default.
+
+    #default_keybinding: vim
+    #default_keybinding: emacs
+
+    #-----------------------------------------------------------------------------
     # Parse and interpret emoji tags (e.g. :heart:) except when the leading colon
     # is backslashed (e.g. \:heart:).
     #
@@ -134,12 +138,15 @@ From within a config file, you can also override Gollum's functionality by redef
     #global_tag_lookup: true,
 
     #-----------------------------------------------------------------------------
-    # Enables MathJax (renders mathematical equations). By default, uses the
-    # TeX-AMS-MML_HTMLorMML config with the autoload-all extension.5
-    #
-    # Equivalent to --mathjax
+    # Use the browser's local timezone instead of the server's timezone for displaying dates.
 
-    #mathjax: true,
+    #show_local_time: true
+
+    #-----------------------------------------------------------------------------
+    # Equivalent to --math. Set math parsing to either mathjax or katex (default)
+
+    #math: :mathjax,
+    #math: :katex,
 
     #-----------------------------------------------------------------------------
     # Specify path to a custom MathJax configuration.
@@ -174,14 +181,10 @@ From within a config file, you can also override Gollum's functionality by redef
     #page_file_dir: [PATH],
 
     #-----------------------------------------------------------------------------
-    # Follow pages across renames in the History view.
+    # Follow pages across renames in the History view. You may set this to `false` to improve performance on wikis with very large histories. 
     # Default: true.
 
-    # Equivalent to --follow-renames
     #follow_renames: true,
-
-    # Equivalent to --no-follow-renames
-    #follow_renames: false,
 
     #-----------------------------------------------------------------------------
     # Specify the port to bind Gollum with.
