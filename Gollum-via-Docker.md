@@ -8,8 +8,9 @@ A Gollum wiki can be run inside a Docker container on Windows, Mac, or Linux. Th
 
 For example:
 
-* `docker pull gollumwiki/gollum:v5.3.0`
-* `docker pull gollumwiki/gollum:master`
+* `docker pull gollumwiki/gollum:master` (latest commit to `master` branch) 
+* `docker pull gollumwiki/gollum:v5.3.3` (specific version)
+* `docker pull gollumwiki/gollum:v5.3` (will pull the latest version from the 5.3 range, e.g. 5.3.3)
 
 The image tagged `master` is based on [the github `master` branch](https://github.com/gollum/gollum), and is deployed to DockerHub whenever an update to that branch passes the build.
 
@@ -17,7 +18,7 @@ The image tagged `master` is based on [the github `master` branch](https://githu
 
 After pulling, the following will allow you to access your wiki at http://127.0.0.1:4567/ on the host machine:
 
-* `docker run --rm -p 4567:4567 -v $(pwd):/wiki gollumwiki/gollum:v5.3` (note: this will pull the latest version in the 5.3 range, e.g. 5.3.3)
+* `docker run --rm -p 4567:4567 -v $(pwd):/wiki gollumwiki/gollum:v5.3`
   * `-v $(pwd):/wiki` tells Docker to use the current working directory as the git repository you want to serve your wiki from
   * alternatively e.g. `-v /path/to/my/git/repo:/wiki`
   * add the `-d` flag to the command **before** the image name (`gollumwiki/gollum:tagname`) to run Gollum in the background
