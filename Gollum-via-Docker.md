@@ -108,3 +108,7 @@ podman run --name gollum --rm --security-opt label=disable --userns=keep-id -v "
 ```
 
 `--userns=keepid` is needed if using a image built after [ad6d910](https://github.com/gollum/gollum/commit/ad6d91097ddc0d457f36b8db8015f491c57295ea). Check the owner of `/wiki` inside the container; it should be `www-data`.
+
+# Unraid
+
+Gollum is available in the [Community Apps](https://unraid.net/community/apps) store on Unraid. After [installing the Community Apps plugin](https://forums.unraid.net/topic/38582-plug-in-community-applications/) on your Unraid machine, simply search for "gollum" and select the resulting app (provided by grtgbln's repository). Follow the on-screen instructions to set up the container, including mapping the Web UI port and (optionally) changing the directory to store Gollum data on your system. Out of the box, this does not provide customization; you can manually edit this app template to pass in a `config.rb` file (see [Docker Compose for example](https://github.com/gollum/gollum/wiki/Gollum-via-docker-compose))
