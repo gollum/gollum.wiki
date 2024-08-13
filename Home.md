@@ -109,7 +109,7 @@ On the day of `2022-04-25`, it will be rendered into:
 
 #### Context-aware template filter
 
-**added in vTBD**
+**Added in v5.3.0**
 
 A template filter named `page_name` that returns the name of the page being created:
 
