@@ -19,6 +19,11 @@ If you want to place your `docker-compose.yml` and/or your `config.rb` file in t
 ```
 mkdir gollum-wiki && cd gollum-wiki
 ```
+**Note**: starting with version 6.0, the container will run with a non-root (UID/GID: 1000/1000) user by default.
+To ensure no permission failures during writes to the mapped working directory add the ownership change to the root folder:
+```
+mkdir gollum-wiki && chown 1000:1000 ./gollum-wiki && cd gollum-wiki
+```
 
 2. Initialize the necessary files and repositories:
 ```
