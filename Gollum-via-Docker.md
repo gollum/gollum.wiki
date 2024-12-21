@@ -14,13 +14,6 @@ For example:
 
 The image tagged `master` is based on [the github `master` branch](https://github.com/gollum/gollum), and is deployed to DockerHub whenever an update to that branch passes the build.
 
-**Note**: starting with version 6.0, the container will run with a non-root user by default.
-To ensure no permission failures during writes to the mapped working directory either:
-*  set the host directory ownership to a host user with UID/GID 1000/1000, using for example `chown 1000:1000 /path/to/my/git/repo`,
-*  or using the `-u=<UID>` option run the container with a host user that has the same UID/GID as the host directory to be mapped to the gollum container. For example:
-   `docker run --name gollum-test --rm -u=1001 -p 4568:4567 -v $(pwd):/wiki gollumwiki/gollum:master`
-
-
 ### Running
 
 After pulling, the following will allow you to access your wiki at http://127.0.0.1:4567/ on the host machine:
@@ -33,6 +26,14 @@ After pulling, the following will allow you to access your wiki at http://127.0.
 Any flags **after** the image name (`gollumwiki/gollum:tagname`) will be passed to the `gollum` command, so you can use all of [Gollum's command line options](https://github.com/gollum/gollum#configuration). For example:
 
 `docker run --rm -p 4567:4567 -v $(pwd):/wiki gollumwiki/gollum:master --mathjax --h1-title`
+
+**Note**: starting with version 6.0, the container will run with a non-root user by default.
+To ensure no permission failures during writes to the mapped working directory either:
+*  set the host directory ownership to a host user with UID/GID 1000/1000, using for example `chown 1000:1000 /path/to/my/git/repo`,
+*  or using the `-u=<UID>` option run the container with a host user that has the same UID/GID as the host directory to be mapped to the gollum container. For example:
+   `docker run --name gollum-test --rm -u=1001 -p 4568:4567 -v $(pwd):/wiki gollumwiki/gollum:master`
+
+If the host directory is not writable, you will see a warning in the container logs: `Warning: /wiki directory does not exist or is not writable. Adjust permissions to mapped host volume.`
 
 # Using docker-compose
 
