@@ -35,7 +35,7 @@ An example approach to using Gollum with `docker-compose` can be found [[here|ht
 
 ### Adjust permissions to mapped host volume
 
-**Note**: starting with version 6.0, the container will run with a non-root user by default. To ensure no permission failures during writes to the mapped working directory either:
+Starting with version 6.0, the container will run with a non-root user by default. To ensure no permission failures during writes to the mapped working directory either:
 
 *  set the host directory ownership to a host user with UID/GID 1000/1000, using for example `chown 1000:1000 /path/to/my/git/repo`,
 *  or using the `-u=<UID>` option run the container with a host user that has the same UID/GID as the host directory to be mapped to the gollum container. For example:
