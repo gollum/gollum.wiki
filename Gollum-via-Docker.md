@@ -1,10 +1,10 @@
 # Running Gollum via Docker
 
-**Note**: we have stopped using latest tag to avoid confusion that can occur when using this tag name. Please use the versioned tags, or the `master` tag for an image that includes the latest features and bugfixes.
+**Note**: we do not use the `latest` tag to avoid confusion that can occur when using this tag name. Please use the versioned tags, or the `master` tag for an image that includes the latest features and bugfixes.
 
 A Gollum wiki can be run inside a Docker container on Windows, Mac, or Linux. The official Docker image on Dockerhub for Gollum is [gollumwiki/gollum](https://hub.docker.com/r/gollumwiki/gollum/tags).
 
-### Pulling
+## Pulling
 
 For example:
 
@@ -14,7 +14,7 @@ For example:
 
 The image tagged `master` is based on [the github `master` branch](https://github.com/gollum/gollum), and is deployed to DockerHub whenever an update to that branch passes the build.
 
-### Running
+## Running
 
 After pulling, the following will allow you to access your wiki at http://127.0.0.1:4567/ on the host machine:
 
@@ -27,19 +27,21 @@ Any flags **after** the image name (`gollumwiki/gollum:tagname`) will be passed 
 
 `docker run --rm -p 4567:4567 -v $(pwd):/wiki gollumwiki/gollum:master --mathjax --h1-title`
 
+### Using Docker Compose
 
+An example approach to using Gollum with `docker-compose` can be found [[here|https://github.com/gollum/gollum/wiki/Gollum-via-docker-compose]].
 
-**Note**: starting with version 6.0, the container will run with a non-root user by default.
-To ensure no permission failures during writes to the mapped working directory either:
+## Troubleshooting
+
+### Adjust permissions to mapped host volume
+
+**Note**: starting with version 6.0, the container will run with a non-root user by default. To ensure no permission failures during writes to the mapped working directory either:
+
 *  set the host directory ownership to a host user with UID/GID 1000/1000, using for example `chown 1000:1000 /path/to/my/git/repo`,
 *  or using the `-u=<UID>` option run the container with a host user that has the same UID/GID as the host directory to be mapped to the gollum container. For example:
    `docker run --name gollum-test --rm -u=1001 -p 4568:4567 -v $(pwd):/wiki gollumwiki/gollum:master`
 
 If the host directory is not writable, you will see a warning in the container logs: `Warning: /wiki directory does not exist or is not writable. Adjust permissions to mapped host volume.`
-
-# Using docker-compose
-
-An example approach to using Gollum with `docker-compose` can be found [[here|https://github.com/gollum/gollum/wiki/Gollum-via-docker-compose]].
 
 # Building your own Docker image
 
