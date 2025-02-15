@@ -112,14 +112,17 @@ There are a couple of [ready-to-use Gollum Docker Images to be found at Docker H
 
 # Podman
 
-Using Podman in rootless mode on a SELinux-enabled system (e.g. Fedora), you may have to do something like this:
+With [rootless Podman](https://github.com/containers/podman?tab=readme-ov-file#rootless) on a SELinux-enabled system (e.g. Fedora):
+
+- use `--userns=keep-id:uid=1000,gid=1000` to map the [non-root user (www-data) in the container](https://github.com/gollum/gollum/pull/1894) to your user,
+- mount volumes with `:z` or similar to relabel the host dir and allow the container to read/write in it.
+
+See podman-run(1) for more information.
 
 ```sh
 podman pull gollumwiki/gollum:master
-podman run --name gollum --rm --security-opt label=disable --userns=keep-id -v "${PWD}":/wiki -p 4567:4567 gollumwiki/gollum:master
+podman run --name gollum --rm --userns=keep-id:uid=1000,gid=1000 -v ~/my-gollum-wiki:/wiki:z -p 4567:4567 gollumwiki/gollum:master
 ```
-
-`--userns=keepid` is needed if using a image built after [ad6d910](https://github.com/gollum/gollum/commit/ad6d91097ddc0d457f36b8db8015f491c57295ea). Check the owner of `/wiki` inside the container; it should be `www-data`.
 
 # Unraid
 
