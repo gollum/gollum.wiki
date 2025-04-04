@@ -89,8 +89,8 @@ Note that most of the options below have equivalents command line switches, with
     #-----------------------------------------------------------------------------
     # What should the default keybinding be on the edit page? Note: the editor will anyway remember the last choice the user made, so this is only to specify the default.
 
-    #default_keybinding: vim
-    #default_keybinding: emacs
+    #default_keybinding: :vim
+    #default_keybinding: :emacs
 
     #-----------------------------------------------------------------------------
     # Parse and interpret emoji tags (e.g. :heart:) except when the leading colon
