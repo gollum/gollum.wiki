@@ -300,14 +300,12 @@ This is an extension to GitHub-style code blocks. Naturally, all pages can benef
     end
     ```
 
-**TODO:** verify and update this + maybe it's time to recap (https://rubygems.org/search?utf8=%E2%9C%93&query=pygments)
-
 As you can see, the code's language/markup is defined next to the opening backticks. There are a variety of languages/markups to use and they depend on which syntax highlighter is currently used in Gollum:
 * [Rouge](https://github.com/jayferd/rouge)
-    * This is the default, unless Python and [Pygments](https://rubygems.org/gems/pygments.rb) is installed in your system. Then, Pygments have more priority.
+    * This is the default, unless Python and the [Pygments](https://rubygems.org/gems/pygments.rb) gem is installed on your system. Then, Pygments has more priority.
     * [Language list for Rouge](https://github.com/jneen/rouge/wiki/List-of-supported-languages-and-lexers).
 * [Pygments](https://rubygems.org/gems/pygments.rb)
-    * Requires Python 2.5+ (2.7.x is recommended).
+    * Requires Python (3.8+ is recommended).
     * [Language list for Pygments](http://pygments.org/docs/lexers/).
 
 Additionally, you can syntax highlight a file from your repository. Naturally, when the file is updated and the page refreshed in browser, the code snippet is updated as well:
