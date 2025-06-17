@@ -28,6 +28,14 @@ sudo gem install github-markdown
 
 ## Debian
 
+### Debian 13 trixie
+Install `gollum` system-wide as root:
+
+```
+apt install ruby ruby-dev build-essential zlib1g-dev libicu-dev ruby-gemojione ruby-mime-types ruby-rugged
+gem install gollum
+```
+
 ### Debian 9.7 - gem
 
 Install `gollum` system-wide as root:
