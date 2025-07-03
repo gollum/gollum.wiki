@@ -4,4 +4,4 @@ You can link to [custom Macros](https://github.com/gollum/gollum/wiki#macros) yo
 
 [Custom macros]
 
-[Custom macros]:Custom-macros
+[Custom macros]:5.0-release-notes
