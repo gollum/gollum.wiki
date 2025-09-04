@@ -46,10 +46,7 @@ Link to audio files, generating a simple HTML5 video tag that allows you to play
 
 You can add alerts to pages with the Note and Warn macros. These macros generate colored flash boxes to highlight important information. Each flash box by default also shows an octicon icon, but for notes this icon can be changed or disabled altogether.
 
-* Note Syntax: `<<Note(string[, string])>>`
-  - Example 1: `<<Note("Did you know?")>>`
-  - Example 2: `<<Note("Did you know?", "bell")>>`
-  - Example 3: `<<Note("Did you know?", "")>>`
+* Note Syntax: `<<Note(string)>>`
 
 ![Screen Shot 2019-09-27 at 13 44 52](https://user-images.githubusercontent.com/571173/65767054-037fdd00-e12d-11e9-81f1-628a36cb8dfb.png)
 
