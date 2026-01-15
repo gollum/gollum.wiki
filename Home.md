@@ -526,6 +526,7 @@ Out of the box, Gollum doesn't support user authentication. Separate projects ex
 
 * [OmniGollum](https://github.com/arr2036/omnigollum) adds OmniAuth for Gollum.  With OmniGollum one can add numerous OAuth providers (Github, Google, etc) to perform authentication.
 * [gollum-auth](https://github.com/bjoernalbers/gollum-auth) provides HTTP basic auth for Gollum.
+* [OAuth2 Proxy](https://github.com/oauth2-proxy/oauth2-proxy) (Gollum 5.3.3+) provides a flexible authentication solution for partially or fully private wikis. It works with most OIDC providers (Keycloak, GitHub, Google, etc.) and passes user identity to Gollum via headers without modifying Gollum itself. See [this discussion](https://github.com/gollum/gollum/discussions/2166) and related gists: [1](https://gist.github.com/fah-mili/8d115a8a6cc89b9a00c493e2d629da9d), [2](https://gist.github.com/fah-mili/7b50987fc0ccc36a239c248ec245a2e5) for setup details.
 
 There are some third party guides to add secure authentication to Gollum via OmniGollum:
 
