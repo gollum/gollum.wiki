@@ -410,7 +410,7 @@ See the result [here](Screenshots#tibetan).
 
 ## Mermaid diagrams
 
-You can use [Mermaid](https://mermaid-js.github.io/) to render diagrams by running Gollum with the `--mermaid` option, and defining a diagram e.g as follows:
+You can use [Mermaid](https://mermaid-js.github.io/) to render diagrams by defining a diagram e.g as follows:
 
 <pre>
 ```mermaid
